@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Pollard Properties \u2014 Call Hygiene Dashboard",
-    "window_label": "Nov 24\u201330, 2026 (Central Time)",
+    "window_label": "Nov 25\u2013Dec 1, 2026 (Central Time)",
     "super_open_loops_window": "web-dashboard/deploy-pack-2026-11-03g/super-window-note.txt",
-    "generated_at": "2026-12-01",
+    "generated_at": "2026-12-02",
     "timezone_note": "America/Chicago (CT) for summary / not_called_back. Ultatel Call Date is already CT wall-clock. Legacy CSVs keep their '(PT)' columns for the old UI.",
     "sources": [
       "Ultatel Call Details CSV",
@@ -17,20 +17,20 @@
       "Callback rule: unanswered/missed inbound counts as no-callback if no matching company OUT within 24 hours.",
       "Super Activity open loops: web-dashboard/deploy-pack-2026-11-03g/super-window-note.txt"
     ],
-    "ultatel_source_file": "call-details-2026-11-24_to_11-30.csv",
-    "window_slug": "2026-11-24_to_2026-11-30"
+    "ultatel_source_file": "call-details-2026-11-25_to_12-01.csv",
+    "window_slug": "2026-11-25_to_2026-12-01"
   },
   "kpis": {
-    "ultatel_inbound": 409,
-    "ultatel_inbound_answered": 314,
-    "ultatel_inbound_no_answer": 95,
-    "ultatel_inbound_no_answer_cleaned": 13,
-    "ultatel_outbound": 182,
-    "ultatel_outbound_answered": 132,
-    "ultatel_outbound_no_answer": 50,
-    "no_callback_24h_unique": 10,
-    "never_company_dialed": 1,
-    "dialed_earlier_only": 6,
+    "ultatel_inbound": 455,
+    "ultatel_inbound_answered": 353,
+    "ultatel_inbound_no_answer": 102,
+    "ultatel_inbound_no_answer_cleaned": 15,
+    "ultatel_outbound": 243,
+    "ultatel_outbound_answered": 181,
+    "ultatel_outbound_no_answer": 62,
+    "no_callback_24h_unique": 12,
+    "never_company_dialed": 2,
+    "dialed_earlier_only": 7,
     "dialed_later_after_24h": 3,
     "super_open_loops": 23,
     "super_ultatel_overlap": 0,
@@ -43,12 +43,30 @@
     "super_avg_talk": "1m 2s"
   },
   "miss_by_extension": {
-    "110 \u2014 Mara Pongayan Priagas": 8,
+    "110 \u2014 Mara Pongayan Priagas": 9,
     "104 \u2014 Jermale(Mel) Stovall": 3,
-    "101 \u2014 Lindsay Smith": 1,
-    "601 \u2014 AI Agent Number Ring Group": 1
+    "601 \u2014 AI Agent Number Ring Group": 2,
+    "101 \u2014 Lindsay Smith": 1
   },
   "missed_sample": [
+    {
+      "caller": "(404) 333-5036",
+      "when": "2026-12-01 10:27 AM",
+      "who": "110 \u2014 Mara Pongayan Priagas",
+      "outcome": "NO ANSWER",
+      "called_back_24h": "No",
+      "message_taken": "Unknown (Ultatel has no message flag)",
+      "super_note": ""
+    },
+    {
+      "caller": "(402) 359-0452",
+      "when": "2026-12-01 9:52 AM",
+      "who": "601 \u2014 AI Agent Number Ring Group",
+      "outcome": "NO ANSWER",
+      "called_back_24h": "No",
+      "message_taken": "Unknown (Ultatel has no message flag)",
+      "super_note": ""
+    },
     {
       "caller": "(314) 934-7114",
       "when": "2026-11-30 2:14 PM",
@@ -168,35 +186,36 @@
     }
   ],
   "summary": {
-    "window_label": "Nov 24\u201330, 2026 (Central Time)",
-    "export_end_ct": "Mon Nov 30, 2026 11:59 PM CT",
-    "total_calls": 260,
-    "answered_calls": 237,
-    "answered_by_super": 213,
-    "answered_by_staff": 24,
-    "missed_calls": 23,
-    "missed_rang_not_answered": 13,
-    "missed_went_to_voicemail": 10,
-    "transfer_failed_calls": 49,
-    "transfer_failed_callers": 34,
+    "window_label": "Nov 25\u2013Dec 1, 2026 (Central Time)",
+    "export_end_ct": "Tue Dec 1, 2026 11:59 PM CT",
+    "total_calls": 291,
+    "answered_calls": 263,
+    "answered_by_super": 232,
+    "answered_by_staff": 31,
+    "missed_calls": 28,
+    "missed_rang_not_answered": 15,
+    "missed_went_to_voicemail": 13,
+    "transfer_failed_calls": 54,
+    "transfer_failed_callers": 37,
     "transfer_failed_anonymous_calls": 0,
-    "transfer_retried_and_answered_calls": 4,
-    "callers_with_a_missed_call": 45,
+    "transfer_retried_and_answered_calls": 7,
+    "callers_with_a_missed_call": 52,
     "callers_got_through_later": 16,
-    "unanswered_callers": 29,
-    "called_back": 4,
-    "not_called_back": 25,
-    "never_called": 14,
+    "unanswered_callers": 36,
+    "called_back": 9,
+    "not_called_back": 27,
+    "never_called": 15,
     "not_called_back_by_group": {
-      "Leasing": 21,
-      "Renewals & Current Resident Issues": 2,
+      "Leasing": 23,
       "Applications": 1,
-      "Maintenance + Leasing": 1
+      "Main line (Super AI receptionist)": 1,
+      "Maintenance": 1,
+      "Renewals & Current Resident Issues": 1
     },
     "not_called_back_by_missed_type": {
-      "Super transfer not answered": 15,
-      "Rang, not answered": 7,
-      "Went to voicemail": 3
+      "Super transfer not answered": 14,
+      "Rang, not answered": 9,
+      "Went to voicemail": 4
     },
     "labels": {
       "total_calls": "Calls we received",
@@ -217,10 +236,10 @@
       "not_called_back": "Of the callers we didn't answer, how many have had no call from our phones since their last unanswered call (through the end of the export). A message Super took doesn't count as a callback.",
       "never_called": "Of the not-called-back callers, how many we never dialed at all during the week (not even before their missed call).",
       "waiting": "For not-called-back callers: time from their last unanswered call to the end of the export.",
-      "reconcile": "260 calls = 237 answered (213 by Super + 24 by staff) + 23 missed (13 rang with no answer + 10 went to voicemail). Of the 213 Super answered, 49 ended in a transfer nobody picked up (34 callers). 45 callers had a missed call or failed transfer; 16 got through later, leaving 29 callers we didn't answer: 4 called back, 25 not called back yet (14 of those never called this week)."
+      "reconcile": "291 calls = 263 answered (232 by Super + 31 by staff) + 28 missed (15 rang with no answer + 13 went to voicemail). Of the 232 Super answered, 54 ended in a transfer nobody picked up (37 callers). 52 callers had a missed call or failed transfer; 16 got through later, leaving 36 callers we didn't answer: 9 called back, 27 not called back yet (15 of those never called this week)."
     },
     "excluded": {
-      "super_transfer_legs": 149,
+      "super_transfer_legs": 164,
       "company_number_legs": 0,
       "duplicate_rows_same_call_id": 0,
       "anonymous_calls_in_total": 0,
@@ -229,16 +248,16 @@
     "source": "Ultatel Call Details CSV; callback = any company OUT-Bound to the caller's number. Super open-loop logs used only to break ties when matching transfers. Personal cells, texts, and Super messages are not visible.",
     "super_links": {
       "source_file": "/workspace/ultatel/super-call-links-latest.csv",
-      "rows_in_file": 204,
+      "rows_in_file": 218,
       "not_called_back_with_link": 15,
-      "called_back_with_link": 2,
+      "called_back_with_link": 4,
       "not_called_back_by_status": {
         "linked": 15,
-        "no Super call": 10
+        "no Super call": 12
       },
       "called_back_by_status": {
-        "(no row)": 2,
-        "linked": 2
+        "(no row)": 5,
+        "linked": 4
       },
       "match_rule": "phone digits + last missed call (CT) within \u00b15 minutes"
     }
@@ -261,8 +280,8 @@
       "extension": "110",
       "agent": "Mara Pongayan Priagas",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 12.2,
-      "waiting": "12h",
+      "hours_since_last_miss": 36.2,
+      "waiting": "1d 12h",
       "called_back": false,
       "callback_ct": "",
       "callback_iso": "",
@@ -277,45 +296,11 @@
       "super_link_note": "Mon Nov 30, 2026 11:49 AM CT direct line to Mara (110), rang not answered; no Super call within \u00b115 min of last miss (Closest call was 3009 min earlier (Sat Nov 28, 2026 9:40:01 AM CT))."
     },
     {
-      "phone": "(270) 727-9903",
-      "phone_digits": "2707279903",
+      "phone": "(724) 797-3612",
+      "phone_digits": "7247973612",
       "caller_name": "",
-      "last_missed_ct": "Mon Nov 30, 2026 4:49 PM CT",
-      "last_missed_iso": "2026-11-30T16:49:49-06:00",
-      "missed_calls": 2,
-      "missed_type": "Super transfer not answered",
-      "missed_types_all": [
-        "Super transfer not answered"
-      ],
-      "transfer_failed_calls": 2,
-      "call_group": "Leasing",
-      "routed_to": "Main line (Super) \u2192 transfer: Stacey Demos 102 (no answer)",
-      "extension": "102",
-      "agent": "Super (AI receptionist) \u2192 staff",
-      "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 7.2,
-      "waiting": "7h",
-      "called_back": false,
-      "callback_ct": "",
-      "callback_iso": "",
-      "hours_to_callback": null,
-      "ever_called_in_window": true,
-      "last_call_id": "1796078989.231483",
-      "transfer_leg_call_ids": [
-        "1796079046.231487"
-      ],
-      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmwv9g5lj46owa2nvud29241m&messageId=cmx3v4oae44117w6xa6bb84yv&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
-      "super_summary_title": "Request to speak with Stacy",
-      "super_summary_text": "",
-      "super_link_status": "linked",
-      "super_link_note": ""
-    },
-    {
-      "phone": "(636) 459-8575",
-      "phone_digits": "6364598575",
-      "caller_name": "",
-      "last_missed_ct": "Mon Nov 30, 2026 3:06 PM CT",
-      "last_missed_iso": "2026-11-30T15:06:01-06:00",
+      "last_missed_ct": "Tue Dec 1, 2026 3:03 PM CT",
+      "last_missed_iso": "2026-12-01T15:03:15-06:00",
       "missed_calls": 2,
       "missed_type": "Super transfer not answered",
       "missed_types_all": [
@@ -334,12 +319,46 @@
       "callback_iso": "",
       "hours_to_callback": null,
       "ever_called_in_window": false,
-      "last_call_id": "1796072761.231134",
+      "last_call_id": "1796158995.232651",
       "transfer_leg_call_ids": [
-        "1796072803.231138"
+        "1796159043.232655"
       ],
-      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmt8vc4281h8dtbhw4jvq5w29&messageId=cmx3repis3uy77w6x1dwkt7ue&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
-      "super_summary_title": "Refund request for keys",
+      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmx55z75x5nrm7w6xuxg3tj97&messageId=cmx56qt9y5pq37w6xfi3c3rn0&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
+      "super_summary_title": "Inquiry about lease details",
+      "super_summary_text": "",
+      "super_link_status": "linked",
+      "super_link_note": ""
+    },
+    {
+      "phone": "(270) 454-3011",
+      "phone_digits": "2704543011",
+      "caller_name": "",
+      "last_missed_ct": "Tue Dec 1, 2026 1:51 PM CT",
+      "last_missed_iso": "2026-12-01T13:51:07-06:00",
+      "missed_calls": 2,
+      "missed_type": "Super transfer not answered",
+      "missed_types_all": [
+        "Super transfer not answered"
+      ],
+      "transfer_failed_calls": 2,
+      "call_group": "Leasing",
+      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "extension": "615",
+      "agent": "Super (AI receptionist) \u2192 staff",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 10.1,
+      "waiting": "10h",
+      "called_back": false,
+      "callback_ct": "",
+      "callback_iso": "",
+      "hours_to_callback": null,
+      "ever_called_in_window": false,
+      "last_call_id": "1796154667.232481",
+      "transfer_leg_call_ids": [
+        "1796154710.232485"
+      ],
+      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmt2yxyeh15jcuabgf5k9d1im&messageId=cmx545v2f5i2n7w6xynshc6or&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
+      "super_summary_title": "Inquiry about transaction fee",
       "super_summary_text": "",
       "super_link_status": "linked",
       "super_link_note": ""
@@ -362,8 +381,8 @@
       "extension": "110",
       "agent": "Mara Pongayan Priagas",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 128.0,
-      "waiting": "5d 7h",
+      "hours_since_last_miss": 152.0,
+      "waiting": "6d 7h",
       "called_back": false,
       "callback_ct": "",
       "callback_iso": "",
@@ -394,8 +413,8 @@
       "extension": "106",
       "agent": "Super (AI receptionist) \u2192 staff",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 131.2,
-      "waiting": "5d 11h",
+      "hours_since_last_miss": 155.2,
+      "waiting": "6d 11h",
       "called_back": false,
       "callback_ct": "",
       "callback_iso": "",
@@ -412,11 +431,11 @@
       "super_link_note": ""
     },
     {
-      "phone": "(314) 708-0368",
-      "phone_digits": "3147080368",
+      "phone": "(636) 251-2430",
+      "phone_digits": "6362512430",
       "caller_name": "",
-      "last_missed_ct": "Mon Nov 30, 2026 5:23 PM CT",
-      "last_missed_iso": "2026-11-30T17:23:11-06:00",
+      "last_missed_ct": "Tue Dec 1, 2026 5:26 PM CT",
+      "last_missed_iso": "2026-12-01T17:26:54-06:00",
       "missed_calls": 1,
       "missed_type": "Super transfer not answered",
       "missed_types_all": [
@@ -424,8 +443,8 @@
       ],
       "transfer_failed_calls": 1,
       "call_group": "Leasing",
-      "routed_to": "Main line (Super) \u2192 transfer: Stacey Demos 102 (no answer) \u2192 Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "extension": "102, 615",
+      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "extension": "615",
       "agent": "Super (AI receptionist) \u2192 staff",
       "transfer_went_to_voicemail": false,
       "hours_since_last_miss": 6.6,
@@ -434,33 +453,32 @@
       "callback_ct": "",
       "callback_iso": "",
       "hours_to_callback": null,
-      "ever_called_in_window": true,
-      "last_call_id": "1796080991.231579",
+      "ever_called_in_window": false,
+      "last_call_id": "1796167614.233035",
       "transfer_leg_call_ids": [
-        "1796081024.231583",
-        "1796081052.231586"
+        "1796167705.233039"
       ],
-      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmtd9rbfz0hc3tpue8fmzvs7d&messageId=cmx3wb4k5461q7w6xrkohdim7&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
-      "super_summary_title": "Calling about property assistance",
+      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmx5btm5h62of7w6xkjzcwvb7&messageId=cmx5bxtt762z07w6x7ktfj9ro&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
+      "super_summary_title": "Inquiry about rental listings",
       "super_summary_text": "",
       "super_link_status": "linked",
       "super_link_note": ""
     },
     {
-      "phone": "(636) 673-4926",
-      "phone_digits": "6366734926",
+      "phone": "(979) 479-2446",
+      "phone_digits": "9794792446",
       "caller_name": "",
-      "last_missed_ct": "Mon Nov 30, 2026 4:51 PM CT",
-      "last_missed_iso": "2026-11-30T16:51:13-06:00",
+      "last_missed_ct": "Tue Dec 1, 2026 4:51 PM CT",
+      "last_missed_iso": "2026-12-01T16:51:23-06:00",
       "missed_calls": 1,
       "missed_type": "Super transfer not answered",
       "missed_types_all": [
         "Super transfer not answered"
       ],
       "transfer_failed_calls": 1,
-      "call_group": "Maintenance + Leasing",
-      "routed_to": "Main line (Super) \u2192 transfer: Jermale(Mel) Stovall 104 (no answer) \u2192 Lindsay Smith 101 (no answer)",
-      "extension": "104, 101",
+      "call_group": "Leasing",
+      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "extension": "615",
       "agent": "Super (AI receptionist) \u2192 staff",
       "transfer_went_to_voicemail": false,
       "hours_since_last_miss": 7.1,
@@ -470,48 +488,346 @@
       "callback_iso": "",
       "hours_to_callback": null,
       "ever_called_in_window": false,
-      "last_call_id": "1796079073.231490",
+      "last_call_id": "1796165483.233000",
       "transfer_leg_call_ids": [
-        "1796079111.231513",
-        "1796079140.231516"
+        "1796165525.233004"
       ],
-      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmm3vijzb0s6oyfsbiqnaib34&messageId=cmx3v73xr445l7w6xy3oi084l&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
-      "super_summary_title": "Clogged toilet maintenance follow-up",
+      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmx5ajybl60637w6x6f33970x&messageId=cmx5aqf9j60jf7w6x4kapzwi7&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
+      "super_summary_title": "Short-term rental inquiry in Florence",
       "super_summary_text": "",
       "super_link_status": "linked",
       "super_link_note": ""
     },
     {
-      "phone": "(757) 621-1102",
-      "phone_digits": "7576211102",
+      "phone": "(314) 780-7021",
+      "phone_digits": "3147807021",
       "caller_name": "",
-      "last_missed_ct": "Mon Nov 30, 2026 4:47 PM CT",
-      "last_missed_iso": "2026-11-30T16:47:52-06:00",
+      "last_missed_ct": "Tue Dec 1, 2026 4:32 PM CT",
+      "last_missed_iso": "2026-12-01T16:32:27-06:00",
+      "missed_calls": 1,
+      "missed_type": "Super transfer not answered",
+      "missed_types_all": [
+        "Super transfer not answered"
+      ],
+      "transfer_failed_calls": 1,
+      "call_group": "Leasing",
+      "routed_to": "Main line (Super) \u2192 transfer: Lindsay Smith 101 (no answer)",
+      "extension": "101",
+      "agent": "Super (AI receptionist) \u2192 staff",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 7.5,
+      "waiting": "7h",
+      "called_back": false,
+      "callback_ct": "",
+      "callback_iso": "",
+      "hours_to_callback": null,
+      "ever_called_in_window": true,
+      "last_call_id": "1796164347.232856",
+      "transfer_leg_call_ids": [
+        "1796164388.232866"
+      ],
+      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmo94fjcn234kmnf9327uz90x&messageId=cmx59yhef5ysq7w6xlcxbz39u&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
+      "super_summary_title": "Call regarding outstanding balance",
+      "super_summary_text": "",
+      "super_link_status": "linked",
+      "super_link_note": ""
+    },
+    {
+      "phone": "(314) 913-2580",
+      "phone_digits": "3149132580",
+      "caller_name": "",
+      "last_missed_ct": "Tue Dec 1, 2026 4:18 PM CT",
+      "last_missed_iso": "2026-12-01T16:18:02-06:00",
+      "missed_calls": 1,
+      "missed_type": "Super transfer not answered",
+      "missed_types_all": [
+        "Super transfer not answered"
+      ],
+      "transfer_failed_calls": 1,
+      "call_group": "Leasing",
+      "routed_to": "Main line (Super) \u2192 transfer: Lindsay Smith 101 \u2192 voicemail \u2192 Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "extension": "101, 615",
+      "agent": "Super (AI receptionist) \u2192 staff",
+      "transfer_went_to_voicemail": true,
+      "hours_since_last_miss": 7.7,
+      "waiting": "7h",
+      "called_back": false,
+      "callback_ct": "",
+      "callback_iso": "",
+      "hours_to_callback": null,
+      "ever_called_in_window": true,
+      "last_call_id": "1796163482.232808",
+      "transfer_leg_call_ids": [
+        "1796163522.232812",
+        "1796163577.232814"
+      ],
+      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmwfedn9t0vulk9r2j1hbevqg&messageId=cmx59h2a55xpy7w6xnylf8929&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
+      "super_summary_title": "Request for Lindsay's call back",
+      "super_summary_text": "",
+      "super_link_status": "linked",
+      "super_link_note": ""
+    },
+    {
+      "phone": "(636) 439-9301",
+      "phone_digits": "6364399301",
+      "caller_name": "",
+      "last_missed_ct": "Tue Dec 1, 2026 2:16 PM CT",
+      "last_missed_iso": "2026-12-01T14:16:40-06:00",
+      "missed_calls": 1,
+      "missed_type": "Super transfer not answered",
+      "missed_types_all": [
+        "Super transfer not answered"
+      ],
+      "transfer_failed_calls": 1,
+      "call_group": "Leasing",
+      "routed_to": "Main line (Super) \u2192 transfer: Lindsay Smith 101 (no answer)",
+      "extension": "101",
+      "agent": "Super (AI receptionist) \u2192 staff",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 9.7,
+      "waiting": "9h",
+      "called_back": false,
+      "callback_ct": "",
+      "callback_iso": "",
+      "hours_to_callback": null,
+      "ever_called_in_window": false,
+      "last_call_id": "1796156200.232539",
+      "transfer_leg_call_ids": [
+        "1796156234.232543"
+      ],
+      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmx54s6255khr7w6xyox5e09m&messageId=cmx55321k5ldg7w6xdb84um8a&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
+      "super_summary_title": "Voicemail for Tiffany from Scott",
+      "super_summary_text": "",
+      "super_link_status": "linked",
+      "super_link_note": ""
+    },
+    {
+      "phone": "(636) 706-9552",
+      "phone_digits": "6367069552",
+      "caller_name": "",
+      "last_missed_ct": "Tue Dec 1, 2026 1:53 PM CT",
+      "last_missed_iso": "2026-12-01T13:53:39-06:00",
+      "missed_calls": 1,
+      "missed_type": "Super transfer not answered",
+      "missed_types_all": [
+        "Super transfer not answered"
+      ],
+      "transfer_failed_calls": 1,
+      "call_group": "Leasing",
+      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "extension": "615",
+      "agent": "Super (AI receptionist) \u2192 staff",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 10.1,
+      "waiting": "10h",
+      "called_back": false,
+      "callback_ct": "",
+      "callback_iso": "",
+      "hours_to_callback": null,
+      "ever_called_in_window": false,
+      "last_call_id": "1796154819.232504",
+      "transfer_leg_call_ids": [
+        "1796154869.232508"
+      ],
+      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmx547dna5i837w6xjvgqgo49&messageId=cmx549m2j5ie67w6xjirnv96m&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
+      "super_summary_title": "Inquiry about villa availability",
+      "super_summary_text": "",
+      "super_link_status": "linked",
+      "super_link_note": ""
+    },
+    {
+      "phone": "(502) 294-0921",
+      "phone_digits": "5022940921",
+      "caller_name": "",
+      "last_missed_ct": "Tue Dec 1, 2026 1:30 PM CT",
+      "last_missed_iso": "2026-12-01T13:30:46-06:00",
       "missed_calls": 1,
       "missed_type": "Went to voicemail",
       "missed_types_all": [
         "Went to voicemail"
       ],
       "transfer_failed_calls": 0,
-      "call_group": "Renewals & Current Resident Issues",
-      "routed_to": "Direct line to Mercedes Recio (ext 108)",
-      "extension": "108",
-      "agent": "Mercedes Recio",
+      "call_group": "Leasing",
+      "routed_to": "Direct line to Mara Pongayan Priagas (ext 110)",
+      "extension": "110",
+      "agent": "Mara Pongayan Priagas",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 7.2,
-      "waiting": "7h",
+      "hours_since_last_miss": 10.5,
+      "waiting": "10h",
       "called_back": false,
       "callback_ct": "",
       "callback_iso": "",
       "hours_to_callback": null,
-      "ever_called_in_window": false,
-      "last_call_id": "1796078842.231440",
+      "ever_called_in_window": true,
+      "last_call_id": "1796153416.232459",
       "transfer_leg_call_ids": [],
       "super_link": "",
       "super_summary_title": "",
       "super_summary_text": "",
       "super_link_status": "no Super call",
-      "super_link_note": "Mon Nov 30, 2026 4:47 PM CT direct line to Mercedes (108), went to voicemail; no Super call within \u00b115 min of last miss (Closest call was 14582 min earlier (Fri Nov 20, 2026 1:45:55 PM CT))."
+      "super_link_note": "Tue Dec 1, 2026 1:30 PM CT direct line to Mara (110), went to voicemail; no Super call from this number in the 30-day individual call metrics export."
+    },
+    {
+      "phone": "(314) 691-6804",
+      "phone_digits": "3146916804",
+      "caller_name": "",
+      "last_missed_ct": "Tue Dec 1, 2026 1:11 PM CT",
+      "last_missed_iso": "2026-12-01T13:11:28-06:00",
+      "missed_calls": 1,
+      "missed_type": "Super transfer not answered",
+      "missed_types_all": [
+        "Super transfer not answered"
+      ],
+      "transfer_failed_calls": 1,
+      "call_group": "Leasing",
+      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "extension": "615",
+      "agent": "Super (AI receptionist) \u2192 staff",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 10.8,
+      "waiting": "10h",
+      "called_back": false,
+      "callback_ct": "",
+      "callback_iso": "",
+      "hours_to_callback": null,
+      "ever_called_in_window": false,
+      "last_call_id": "1796152288.232397",
+      "transfer_leg_call_ids": [
+        "1796152330.232401"
+      ],
+      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmx52p55e5dib7w6xaqruqll6&messageId=cmx52qxgw5dpq7w6xvyemgn2j&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
+      "super_summary_title": "Management call request",
+      "super_summary_text": "",
+      "super_link_status": "linked",
+      "super_link_note": ""
+    },
+    {
+      "phone": "(404) 333-5036",
+      "phone_digits": "4043335036",
+      "caller_name": "",
+      "last_missed_ct": "Tue Dec 1, 2026 12:27 PM CT",
+      "last_missed_iso": "2026-12-01T12:27:43-06:00",
+      "missed_calls": 1,
+      "missed_type": "Rang, not answered",
+      "missed_types_all": [
+        "Rang, not answered"
+      ],
+      "transfer_failed_calls": 0,
+      "call_group": "Leasing",
+      "routed_to": "Direct line to Mara Pongayan Priagas (ext 110)",
+      "extension": "110",
+      "agent": "Mara Pongayan Priagas",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 11.5,
+      "waiting": "11h",
+      "called_back": false,
+      "callback_ct": "",
+      "callback_iso": "",
+      "hours_to_callback": null,
+      "ever_called_in_window": true,
+      "last_call_id": "1796149663.232317",
+      "transfer_leg_call_ids": [],
+      "super_link": "",
+      "super_summary_title": "",
+      "super_summary_text": "",
+      "super_link_status": "no Super call",
+      "super_link_note": "Tue Dec 1, 2026 12:27 PM CT direct line to Mara (110), rang not answered; no Super call within \u00b115 min of last miss (Closest call was 25 min earlier (Tue Dec 1, 2026 12:02:31 PM CT))."
+    },
+    {
+      "phone": "(862) 226-0167",
+      "phone_digits": "8622260167",
+      "caller_name": "",
+      "last_missed_ct": "Tue Dec 1, 2026 12:06 PM CT",
+      "last_missed_iso": "2026-12-01T12:06:54-06:00",
+      "missed_calls": 1,
+      "missed_type": "Went to voicemail",
+      "missed_types_all": [
+        "Went to voicemail"
+      ],
+      "transfer_failed_calls": 0,
+      "call_group": "Leasing",
+      "routed_to": "Direct line to Mara Pongayan Priagas (ext 110)",
+      "extension": "110",
+      "agent": "Mara Pongayan Priagas",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 11.9,
+      "waiting": "11h",
+      "called_back": false,
+      "callback_ct": "",
+      "callback_iso": "",
+      "hours_to_callback": null,
+      "ever_called_in_window": true,
+      "last_call_id": "1796148384.232225",
+      "transfer_leg_call_ids": [],
+      "super_link": "",
+      "super_summary_title": "",
+      "super_summary_text": "",
+      "super_link_status": "no Super call",
+      "super_link_note": "Tue Dec 1, 2026 12:06 PM CT direct line to Mara (110), went to voicemail; no Super call from this number in the 30-day individual call metrics export."
+    },
+    {
+      "phone": "(402) 359-0452",
+      "phone_digits": "4023590452",
+      "caller_name": "",
+      "last_missed_ct": "Tue Dec 1, 2026 11:52 AM CT",
+      "last_missed_iso": "2026-12-01T11:52:15-06:00",
+      "missed_calls": 1,
+      "missed_type": "Rang, not answered",
+      "missed_types_all": [
+        "Rang, not answered"
+      ],
+      "transfer_failed_calls": 0,
+      "call_group": "Main line (Super AI receptionist)",
+      "routed_to": "Main number \u2192 AI ring group 601 (Super)",
+      "extension": "601",
+      "agent": "Super (AI receptionist)",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 12.1,
+      "waiting": "12h",
+      "called_back": false,
+      "callback_ct": "",
+      "callback_iso": "",
+      "hours_to_callback": null,
+      "ever_called_in_window": false,
+      "last_call_id": "1796147535.232102",
+      "transfer_leg_call_ids": [],
+      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmv8h7uu92i14m9fkhnzfuv4k&messageId=cmx4zqs9j53j57w6x0ac92teh&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
+      "super_summary_title": "Transfer to project management team",
+      "super_summary_text": "",
+      "super_link_status": "linked",
+      "super_link_note": ""
+    },
+    {
+      "phone": "(314) 390-0404",
+      "phone_digits": "3143900404",
+      "caller_name": "",
+      "last_missed_ct": "Tue Dec 1, 2026 8:50 AM CT",
+      "last_missed_iso": "2026-12-01T08:50:15-06:00",
+      "missed_calls": 1,
+      "missed_type": "Went to voicemail",
+      "missed_types_all": [
+        "Went to voicemail"
+      ],
+      "transfer_failed_calls": 0,
+      "call_group": "Maintenance",
+      "routed_to": "Direct line to Jermale(Mel) Stovall (ext 104)",
+      "extension": "104",
+      "agent": "Jermale(Mel) Stovall",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 15.2,
+      "waiting": "15h",
+      "called_back": false,
+      "callback_ct": "",
+      "callback_iso": "",
+      "hours_to_callback": null,
+      "ever_called_in_window": false,
+      "last_call_id": "1796136585.231617",
+      "transfer_leg_call_ids": [],
+      "super_link": "",
+      "super_summary_title": "",
+      "super_summary_text": "",
+      "super_link_status": "no Super call",
+      "super_link_note": "Tue Dec 1, 2026 8:50 AM CT direct line to Mel (104), went to voicemail; no Super call from this number in the 30-day individual call metrics export."
     },
     {
       "phone": "(314) 934-7114",
@@ -530,8 +846,8 @@
       "extension": "110",
       "agent": "Mara Pongayan Priagas",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 7.8,
-      "waiting": "7h",
+      "hours_since_last_miss": 31.8,
+      "waiting": "1d 7h",
       "called_back": false,
       "callback_ct": "",
       "callback_iso": "",
@@ -544,74 +860,6 @@
       "super_summary_text": "",
       "super_link_status": "no Super call",
       "super_link_note": "Mon Nov 30, 2026 4:14 PM CT direct line to Mara (110), rang not answered; no Super call from this number in the 30-day individual call metrics export."
-    },
-    {
-      "phone": "(573) 308-5539",
-      "phone_digits": "5733085539",
-      "caller_name": "",
-      "last_missed_ct": "Mon Nov 30, 2026 3:41 PM CT",
-      "last_missed_iso": "2026-11-30T15:41:25-06:00",
-      "missed_calls": 1,
-      "missed_type": "Super transfer not answered",
-      "missed_types_all": [
-        "Super transfer not answered"
-      ],
-      "transfer_failed_calls": 1,
-      "call_group": "Leasing",
-      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "extension": "615",
-      "agent": "Super (AI receptionist) \u2192 staff",
-      "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 8.3,
-      "waiting": "8h",
-      "called_back": false,
-      "callback_ct": "",
-      "callback_iso": "",
-      "hours_to_callback": null,
-      "ever_called_in_window": true,
-      "last_call_id": "1796074885.231239",
-      "transfer_leg_call_ids": [
-        "1796074937.231243"
-      ],
-      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmwwixhp855ada2nvrrc8gnhd&messageId=cmx3spah03ydn7w6xbgbqp9c7&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
-      "super_summary_title": "Caller requesting rental information",
-      "super_summary_text": "",
-      "super_link_status": "linked",
-      "super_link_note": ""
-    },
-    {
-      "phone": "(770) 349-9317",
-      "phone_digits": "7703499317",
-      "caller_name": "",
-      "last_missed_ct": "Mon Nov 30, 2026 3:02 PM CT",
-      "last_missed_iso": "2026-11-30T15:02:18-06:00",
-      "missed_calls": 1,
-      "missed_type": "Super transfer not answered",
-      "missed_types_all": [
-        "Super transfer not answered"
-      ],
-      "transfer_failed_calls": 1,
-      "call_group": "Leasing",
-      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "extension": "615",
-      "agent": "Super (AI receptionist) \u2192 staff",
-      "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 9.0,
-      "waiting": "8h",
-      "called_back": false,
-      "callback_ct": "",
-      "callback_iso": "",
-      "hours_to_callback": null,
-      "ever_called_in_window": false,
-      "last_call_id": "1796072538.231111",
-      "transfer_leg_call_ids": [
-        "1796072573.231115"
-      ],
-      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmv8gei6q2g5tm9fkw2xrbuwx&messageId=cmx3rajq33upj7w6xp7akg4oc&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
-      "super_summary_title": "Inquiry for Ground Floor Apartment",
-      "super_summary_text": "",
-      "super_link_status": "linked",
-      "super_link_note": ""
     },
     {
       "phone": "(314) 332-6077",
@@ -630,8 +878,8 @@
       "extension": "615",
       "agent": "Super (AI receptionist) \u2192 staff",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 9.6,
-      "waiting": "9h",
+      "hours_since_last_miss": 33.6,
+      "waiting": "1d 9h",
       "called_back": false,
       "callback_ct": "",
       "callback_iso": "",
@@ -664,8 +912,8 @@
       "extension": "102, 615",
       "agent": "Super (AI receptionist) \u2192 staff",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 9.7,
-      "waiting": "9h",
+      "hours_since_last_miss": 33.7,
+      "waiting": "1d 9h",
       "called_back": false,
       "callback_ct": "",
       "callback_iso": "",
@@ -699,8 +947,8 @@
       "extension": "108",
       "agent": "Mercedes Recio",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 10.1,
-      "waiting": "10h",
+      "hours_since_last_miss": 34.1,
+      "waiting": "1d 10h",
       "called_back": false,
       "callback_ct": "",
       "callback_iso": "",
@@ -713,40 +961,6 @@
       "super_summary_text": "",
       "super_link_status": "no Super call",
       "super_link_note": "Mon Nov 30, 2026 1:51 PM CT direct line to Mercedes (108), went to voicemail; no Super call within \u00b115 min of last miss (Closest call was 162 min earlier (Mon Nov 30, 2026 11:10:06 AM CT))."
-    },
-    {
-      "phone": "(573) 808-4611",
-      "phone_digits": "5738084611",
-      "caller_name": "",
-      "last_missed_ct": "Mon Nov 30, 2026 1:47 PM CT",
-      "last_missed_iso": "2026-11-30T13:47:10-06:00",
-      "missed_calls": 1,
-      "missed_type": "Super transfer not answered",
-      "missed_types_all": [
-        "Super transfer not answered"
-      ],
-      "transfer_failed_calls": 1,
-      "call_group": "Leasing",
-      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "extension": "615",
-      "agent": "Super (AI receptionist) \u2192 staff",
-      "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 10.2,
-      "waiting": "10h",
-      "called_back": false,
-      "callback_ct": "",
-      "callback_iso": "",
-      "hours_to_callback": null,
-      "ever_called_in_window": false,
-      "last_call_id": "1796068030.230866",
-      "transfer_leg_call_ids": [
-        "1796068077.230870"
-      ],
-      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmvjx60vh0zf9sxrf55loq2qc&messageId=cmx3ol2p73mzh7w6xac3mov3e&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
-      "super_summary_title": "Inquiries about moving in",
-      "super_summary_text": "",
-      "super_link_status": "linked",
-      "super_link_note": ""
     },
     {
       "phone": "(910) 479-6121",
@@ -765,8 +979,8 @@
       "extension": "110",
       "agent": "Mara Pongayan Priagas",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 10.8,
-      "waiting": "10h",
+      "hours_since_last_miss": 34.8,
+      "waiting": "1d 10h",
       "called_back": false,
       "callback_ct": "",
       "callback_iso": "",
@@ -797,8 +1011,8 @@
       "extension": "101",
       "agent": "Lindsay Smith",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 80.0,
-      "waiting": "3d 8h",
+      "hours_since_last_miss": 104.0,
+      "waiting": "4d 8h",
       "called_back": false,
       "callback_ct": "",
       "callback_iso": "",
@@ -829,8 +1043,8 @@
       "extension": "101, 615",
       "agent": "Super (AI receptionist) \u2192 staff",
       "transfer_went_to_voicemail": true,
-      "hours_since_last_miss": 128.8,
-      "waiting": "5d 8h",
+      "hours_since_last_miss": 152.8,
+      "waiting": "6d 8h",
       "called_back": false,
       "callback_ct": "",
       "callback_iso": "",
@@ -864,8 +1078,8 @@
       "extension": "615",
       "agent": "Super (AI receptionist) \u2192 staff",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 129.6,
-      "waiting": "5d 9h",
+      "hours_since_last_miss": 153.6,
+      "waiting": "6d 9h",
       "called_back": false,
       "callback_ct": "",
       "callback_iso": "",
@@ -898,8 +1112,8 @@
       "extension": "110",
       "agent": "Mara Pongayan Priagas",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 130.5,
-      "waiting": "5d 10h",
+      "hours_since_last_miss": 154.5,
+      "waiting": "6d 10h",
       "called_back": false,
       "callback_ct": "",
       "callback_iso": "",
@@ -930,8 +1144,8 @@
       "extension": "110",
       "agent": "Mara Pongayan Priagas",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 130.7,
-      "waiting": "5d 10h",
+      "hours_since_last_miss": 154.7,
+      "waiting": "6d 10h",
       "called_back": false,
       "callback_ct": "",
       "callback_iso": "",
@@ -944,149 +1158,221 @@
       "super_summary_text": "",
       "super_link_status": "no Super call",
       "super_link_note": "Wed Nov 25, 2026 1:19 PM CT direct line to Mara (110), rang not answered; no Super call from this number in the 30-day individual call metrics export."
-    },
-    {
-      "phone": "(636) 639-0021",
-      "phone_digits": "6366390021",
-      "caller_name": "",
-      "last_missed_ct": "Tue Nov 24, 2026 2:46 PM CT",
-      "last_missed_iso": "2026-11-24T14:46:45-06:00",
-      "missed_calls": 1,
-      "missed_type": "Super transfer not answered",
-      "missed_types_all": [
-        "Super transfer not answered"
-      ],
-      "transfer_failed_calls": 1,
-      "call_group": "Leasing",
-      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "extension": "615",
-      "agent": "Super (AI receptionist) \u2192 staff",
-      "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 153.2,
-      "waiting": "6d 9h",
-      "called_back": false,
-      "callback_ct": "",
-      "callback_iso": "",
-      "hours_to_callback": null,
-      "ever_called_in_window": false,
-      "last_call_id": "1795553205.228357",
-      "transfer_leg_call_ids": [
-        "1795553241.228361"
-      ],
-      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmm6uus5k0tvvjd8kgz4w5h85&messageId=cmwv636733zl7a2nvmqyi92ml&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
-      "super_summary_title": "Move-out process inquiry from tenant",
-      "super_summary_text": "",
-      "super_link_status": "linked",
-      "super_link_note": ""
-    },
-    {
-      "phone": "(812) 371-0750",
-      "phone_digits": "8123710750",
-      "caller_name": "",
-      "last_missed_ct": "Tue Nov 24, 2026 12:10 PM CT",
-      "last_missed_iso": "2026-11-24T12:10:52-06:00",
-      "missed_calls": 1,
-      "missed_type": "Super transfer not answered",
-      "missed_types_all": [
-        "Super transfer not answered"
-      ],
-      "transfer_failed_calls": 1,
-      "call_group": "Leasing",
-      "routed_to": "Main line (Super) \u2192 transfer: Lindsay Smith 101 \u2192 voicemail",
-      "extension": "101",
-      "agent": "Super (AI receptionist) \u2192 staff",
-      "transfer_went_to_voicemail": true,
-      "hours_since_last_miss": 155.8,
-      "waiting": "6d 11h",
-      "called_back": false,
-      "callback_ct": "",
-      "callback_iso": "",
-      "hours_to_callback": null,
-      "ever_called_in_window": false,
-      "last_call_id": "1795543852.228209",
-      "transfer_leg_call_ids": [
-        "1795543896.228213"
-      ],
-      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmw9wy37m0h5h8p6bdrucn1gd&messageId=cmwv0gaze3o0va2nv64b1cp6i&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
-      "super_summary_title": "Transfer request to Lindsay",
-      "super_summary_text": "",
-      "super_link_status": "linked",
-      "super_link_note": ""
-    },
-    {
-      "phone": "(903) 330-9034",
-      "phone_digits": "9033309034",
-      "caller_name": "",
-      "last_missed_ct": "Tue Nov 24, 2026 11:34 AM CT",
-      "last_missed_iso": "2026-11-24T11:34:21-06:00",
-      "missed_calls": 1,
-      "missed_type": "Super transfer not answered",
-      "missed_types_all": [
-        "Super transfer not answered"
-      ],
-      "transfer_failed_calls": 1,
-      "call_group": "Leasing",
-      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "extension": "615",
-      "agent": "Super (AI receptionist) \u2192 staff",
-      "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 156.4,
-      "waiting": "6d 12h",
-      "called_back": false,
-      "callback_ct": "",
-      "callback_iso": "",
-      "hours_to_callback": null,
-      "ever_called_in_window": true,
-      "last_call_id": "1795541661.228143",
-      "transfer_leg_call_ids": [
-        "1795541710.228147"
-      ],
-      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmwntoz3c3f1pksbai8tlaztm&messageId=cmwuz75283ljpa2nv3c23la3b&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
-      "super_summary_title": "Leasing office message request",
-      "super_summary_text": "",
-      "super_link_status": "linked",
-      "super_link_note": ""
-    },
-    {
-      "phone": "(660) 341-7455",
-      "phone_digits": "6603417455",
-      "caller_name": "",
-      "last_missed_ct": "Tue Nov 24, 2026 8:40 AM CT",
-      "last_missed_iso": "2026-11-24T08:40:01-06:00",
-      "missed_calls": 1,
-      "missed_type": "Went to voicemail",
-      "missed_types_all": [
-        "Went to voicemail"
-      ],
-      "transfer_failed_calls": 0,
-      "call_group": "Leasing",
-      "routed_to": "Direct line to Mara Pongayan Priagas (ext 110)",
-      "extension": "110",
-      "agent": "Mara Pongayan Priagas",
-      "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 159.3,
-      "waiting": "6d 15h",
-      "called_back": false,
-      "callback_ct": "",
-      "callback_iso": "",
-      "hours_to_callback": null,
-      "ever_called_in_window": false,
-      "last_call_id": "1795531171.227726",
-      "transfer_leg_call_ids": [],
-      "super_link": "",
-      "super_summary_title": "",
-      "super_summary_text": "",
-      "super_link_status": "no Super call",
-      "super_link_note": "Tue Nov 24, 2026 8:40 AM CT direct voicemail to Mara (110); not in Activity. Closest Super call from this number was Tue Nov 17, 2026 2:56:27 PM CT."
     }
   ],
   "not_called_back_by_group": {
-    "Leasing": 21,
-    "Renewals & Current Resident Issues": 2,
+    "Leasing": 23,
     "Applications": 1,
-    "Maintenance + Leasing": 1
+    "Main line (Super AI receptionist)": 1,
+    "Maintenance": 1,
+    "Renewals & Current Resident Issues": 1
   },
   "called_back": [
+    {
+      "phone": "(417) 291-0802",
+      "phone_digits": "4172910802",
+      "caller_name": "",
+      "last_missed_ct": "Tue Dec 1, 2026 4:24 PM CT",
+      "last_missed_iso": "2026-12-01T16:24:48-06:00",
+      "missed_calls": 1,
+      "missed_type": "Super transfer not answered",
+      "missed_types_all": [
+        "Super transfer not answered"
+      ],
+      "transfer_failed_calls": 1,
+      "call_group": "Leasing",
+      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "extension": "615",
+      "agent": "Super (AI receptionist) \u2192 staff",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 7.6,
+      "waiting": "",
+      "called_back": true,
+      "callback_ct": "Tue Dec 1, 2026 5:50 PM CT",
+      "callback_iso": "2026-12-01T17:50:48-06:00",
+      "hours_to_callback": 1.4,
+      "ever_called_in_window": true,
+      "last_call_id": "1796163888.232833",
+      "transfer_leg_call_ids": [
+        "1796163933.232837"
+      ],
+      "super_link": "",
+      "super_summary_title": "",
+      "super_summary_text": "",
+      "super_link_status": "",
+      "super_link_note": ""
+    },
+    {
+      "phone": "(314) 441-9189",
+      "phone_digits": "3144419189",
+      "caller_name": "",
+      "last_missed_ct": "Tue Dec 1, 2026 10:44 AM CT",
+      "last_missed_iso": "2026-12-01T10:44:25-06:00",
+      "missed_calls": 1,
+      "missed_type": "Super transfer not answered",
+      "missed_types_all": [
+        "Super transfer not answered"
+      ],
+      "transfer_failed_calls": 1,
+      "call_group": "Leasing",
+      "routed_to": "Main line (Super) \u2192 transfer: Stacey Demos 102 (no answer)",
+      "extension": "102",
+      "agent": "Super (AI receptionist) \u2192 staff",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 13.3,
+      "waiting": "",
+      "called_back": true,
+      "callback_ct": "Tue Dec 1, 2026 11:24 AM CT",
+      "callback_iso": "2026-12-01T11:24:10-06:00",
+      "hours_to_callback": 0.7,
+      "ever_called_in_window": true,
+      "last_call_id": "1796143465.231891",
+      "transfer_leg_call_ids": [
+        "1796143507.231897"
+      ],
+      "super_link": "",
+      "super_summary_title": "",
+      "super_summary_text": "",
+      "super_link_status": "",
+      "super_link_note": ""
+    },
+    {
+      "phone": "(314) 708-0368",
+      "phone_digits": "3147080368",
+      "caller_name": "",
+      "last_missed_ct": "Tue Dec 1, 2026 10:13 AM CT",
+      "last_missed_iso": "2026-12-01T10:13:46-06:00",
+      "missed_calls": 2,
+      "missed_type": "Super transfer not answered",
+      "missed_types_all": [
+        "Super transfer not answered"
+      ],
+      "transfer_failed_calls": 2,
+      "call_group": "Leasing",
+      "routed_to": "Main line (Super) \u2192 transfer: Stacey Demos 102 (no answer) \u2192 Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "extension": "102, 615",
+      "agent": "Super (AI receptionist) \u2192 staff",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 13.8,
+      "waiting": "",
+      "called_back": true,
+      "callback_ct": "Tue Dec 1, 2026 2:33 PM CT",
+      "callback_iso": "2026-12-01T14:33:31-06:00",
+      "hours_to_callback": 4.3,
+      "ever_called_in_window": true,
+      "last_call_id": "1796141626.231743",
+      "transfer_leg_call_ids": [
+        "1796141668.231747",
+        "1796141698.231750"
+      ],
+      "super_link": "",
+      "super_summary_title": "",
+      "super_summary_text": "",
+      "super_link_status": "",
+      "super_link_note": ""
+    },
+    {
+      "phone": "(573) 308-5539",
+      "phone_digits": "5733085539",
+      "caller_name": "",
+      "last_missed_ct": "Mon Nov 30, 2026 3:41 PM CT",
+      "last_missed_iso": "2026-11-30T15:41:25-06:00",
+      "missed_calls": 1,
+      "missed_type": "Super transfer not answered",
+      "missed_types_all": [
+        "Super transfer not answered"
+      ],
+      "transfer_failed_calls": 1,
+      "call_group": "Leasing",
+      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "extension": "615",
+      "agent": "Super (AI receptionist) \u2192 staff",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 32.3,
+      "waiting": "",
+      "called_back": true,
+      "callback_ct": "Tue Dec 1, 2026 11:24 AM CT",
+      "callback_iso": "2026-12-01T11:24:58-06:00",
+      "hours_to_callback": 19.7,
+      "ever_called_in_window": true,
+      "last_call_id": "1796074885.231239",
+      "transfer_leg_call_ids": [
+        "1796074937.231243"
+      ],
+      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmwwixhp855ada2nvrrc8gnhd&messageId=cmx3spah03ydn7w6xbgbqp9c7&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
+      "super_summary_title": "Caller requesting rental information",
+      "super_summary_text": "",
+      "super_link_status": "linked",
+      "super_link_note": ""
+    },
+    {
+      "phone": "(636) 459-8575",
+      "phone_digits": "6364598575",
+      "caller_name": "",
+      "last_missed_ct": "Mon Nov 30, 2026 3:06 PM CT",
+      "last_missed_iso": "2026-11-30T15:06:01-06:00",
+      "missed_calls": 2,
+      "missed_type": "Super transfer not answered",
+      "missed_types_all": [
+        "Super transfer not answered"
+      ],
+      "transfer_failed_calls": 2,
+      "call_group": "Leasing",
+      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "extension": "615",
+      "agent": "Super (AI receptionist) \u2192 staff",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 32.9,
+      "waiting": "",
+      "called_back": true,
+      "callback_ct": "Tue Dec 1, 2026 12:16 PM CT",
+      "callback_iso": "2026-12-01T12:16:28-06:00",
+      "hours_to_callback": 21.2,
+      "ever_called_in_window": true,
+      "last_call_id": "1796072761.231134",
+      "transfer_leg_call_ids": [
+        "1796072803.231138"
+      ],
+      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmt8vc4281h8dtbhw4jvq5w29&messageId=cmx3repis3uy77w6x1dwkt7ue&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
+      "super_summary_title": "Refund request for keys",
+      "super_summary_text": "",
+      "super_link_status": "linked",
+      "super_link_note": ""
+    },
+    {
+      "phone": "(770) 349-9317",
+      "phone_digits": "7703499317",
+      "caller_name": "",
+      "last_missed_ct": "Mon Nov 30, 2026 3:02 PM CT",
+      "last_missed_iso": "2026-11-30T15:02:18-06:00",
+      "missed_calls": 1,
+      "missed_type": "Super transfer not answered",
+      "missed_types_all": [
+        "Super transfer not answered"
+      ],
+      "transfer_failed_calls": 1,
+      "call_group": "Leasing",
+      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "extension": "615",
+      "agent": "Super (AI receptionist) \u2192 staff",
+      "transfer_went_to_voicemail": false,
+      "hours_since_last_miss": 33.0,
+      "waiting": "",
+      "called_back": true,
+      "callback_ct": "Tue Dec 1, 2026 10:37 AM CT",
+      "callback_iso": "2026-12-01T10:37:59-06:00",
+      "hours_to_callback": 19.6,
+      "ever_called_in_window": true,
+      "last_call_id": "1796072538.231111",
+      "transfer_leg_call_ids": [
+        "1796072573.231115"
+      ],
+      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmv8gei6q2g5tm9fkw2xrbuwx&messageId=cmx3rajq33upj7w6xp7akg4oc&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
+      "super_summary_title": "Inquiry for Ground Floor Apartment",
+      "super_summary_text": "",
+      "super_link_status": "linked",
+      "super_link_note": ""
+    },
     {
       "phone": "(636) 358-8827",
       "phone_digits": "6363588827",
@@ -1104,7 +1390,7 @@
       "extension": "615",
       "agent": "Super (AI receptionist) \u2192 staff",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 12.5,
+      "hours_since_last_miss": 36.5,
       "waiting": "",
       "called_back": true,
       "callback_ct": "Mon Nov 30, 2026 12:10 PM CT",
@@ -1139,7 +1425,7 @@
       "extension": "615",
       "agent": "Super (AI receptionist) \u2192 staff",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 60.1,
+      "hours_since_last_miss": 84.1,
       "waiting": "",
       "called_back": true,
       "callback_ct": "Mon Nov 30, 2026 9:34 AM CT",
@@ -1173,7 +1459,7 @@
       "extension": "615",
       "agent": "Super (AI receptionist) \u2192 staff",
       "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 127.9,
+      "hours_since_last_miss": 151.9,
       "waiting": "",
       "called_back": true,
       "callback_ct": "Mon Nov 30, 2026 12:04 PM CT",
@@ -1189,194 +1475,49 @@
       "super_summary_text": "",
       "super_link_status": "linked",
       "super_link_note": ""
-    },
-    {
-      "phone": "(270) 727-2119",
-      "phone_digits": "2707272119",
-      "caller_name": "",
-      "last_missed_ct": "Tue Nov 24, 2026 5:08 PM CT",
-      "last_missed_iso": "2026-11-24T17:08:18-06:00",
-      "missed_calls": 1,
-      "missed_type": "Super transfer not answered",
-      "missed_types_all": [
-        "Super transfer not answered"
-      ],
-      "transfer_failed_calls": 1,
-      "call_group": "Leasing",
-      "routed_to": "Main line (Super) \u2192 transfer: Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "extension": "615",
-      "agent": "Super (AI receptionist) \u2192 staff",
-      "transfer_went_to_voicemail": false,
-      "hours_since_last_miss": 150.9,
-      "waiting": "",
-      "called_back": true,
-      "callback_ct": "Wed Nov 25, 2026 9:54 AM CT",
-      "callback_iso": "2026-11-25T09:54:33-06:00",
-      "hours_to_callback": 16.8,
-      "ever_called_in_window": true,
-      "last_call_id": "1795561698.228695",
-      "transfer_leg_call_ids": [
-        "1795561765.228699"
-      ],
-      "super_link": "https://ai.hiresuper.com/dashboard/activity?threadId=cmwvb2r4r48wta2nvc2kjtt6x&messageId=cmwvb5y4x491ga2nvieq85da3&companyId=55270964-b8a2-422b-bf44-a37f4563d239",
-      "super_summary_title": "Inquiry about 3-bedroom apartments",
-      "super_summary_text": "",
-      "super_link_status": "linked",
-      "super_link_note": ""
     }
   ],
   "super_transfers_unanswered": {
     "attribution_rule": "Ultatel has no field linking a transfer leg to the caller's call, so each leg from Super's number (314) 665-2265 is matched to the answered main-line (601) call it sits inside (leg starts after the call starts and ends no more than 3 seconds after the call ends). If more than one call fits, Super's own log (caller phone + CT time) breaks the tie; otherwise the leg is left unattributed. Legs within one call are collapsed into one transfer attempt; it failed if no person picked up any leg.",
-    "legs_total": 144,
-    "legs_matched": 106,
-    "legs_match_rate_pct": 73.6,
+    "legs_total": 154,
+    "legs_matched": 124,
+    "legs_match_rate_pct": 80.5,
     "legs_by_method": {
-      "time containment (single call)": 106,
-      "ambiguous": 33,
+      "time containment (single call)": 124,
+      "ambiguous": 25,
       "unmatched": 5
     },
-    "not_answered_legs": 85,
-    "not_answered_legs_matched": 62,
-    "not_answered_legs_match_rate_pct": 72.9,
-    "attempts_matched": 93,
-    "failed_attempts_matched": 49,
+    "not_answered_legs": 91,
+    "not_answered_legs_matched": 72,
+    "not_answered_legs_match_rate_pct": 79.1,
+    "attempts_matched": 106,
+    "failed_attempts_matched": 54,
     "failed_attempts_by_group": {
-      "Leasing": 46,
+      "Leasing": 50,
       "Direct line \u2014 Junior Ruiz (112)": 1,
       "Direct line \u2014 Rania Lombera (107)": 1,
       "Applications": 1,
       "Emergency line": 1,
-      "Maintenance": 1
+      "Maintenance": 1,
+      "Renewals & Current Resident Issues": 1
     },
     "failed_attempts_by_groups_tried": {
-      "Leasing": 44,
+      "Leasing": 48,
       "Direct line \u2014 Junior Ruiz (112) + Leasing": 1,
       "Direct line \u2014 Rania Lombera (107)": 1,
       "Applications": 1,
       "Emergency line": 1,
-      "Maintenance + Leasing": 1
+      "Maintenance + Leasing": 1,
+      "Renewals & Current Resident Issues": 1
     },
     "failed_attempts_to_voicemail": 3,
-    "retried_and_answered": 4,
-    "unattributed_failed_attempts": 19,
+    "retried_and_answered": 7,
+    "unattributed_failed_attempts": 18,
     "unattributed_failed_by_group": {
-      "Leasing": 18,
-      "Maintenance": 1,
+      "Leasing": 17,
       "Direct line \u2014 Junior Ruiz (112)": 1
     },
     "unattributed_failed_attempts_list": [
-      {
-        "first_leg_ct": "Tue Nov 24, 2026 10:06 AM CT",
-        "first_leg_iso": "2026-11-24T10:06:30-06:00",
-        "legs": 2,
-        "failed": true,
-        "why": "ambiguous",
-        "groups_tried": [
-          "Maintenance",
-          "Leasing"
-        ],
-        "tried": "Jermale(Mel) Stovall 104 (no answer) \u2192 Lindsay Smith 101 (no answer)",
-        "possible_callers": [
-          "(623) 278-1919",
-          "(941) 397-1166"
-        ],
-        "call_ids": [
-          "1795536390.227814",
-          "1795536419.227817"
-        ]
-      },
-      {
-        "first_leg_ct": "Tue Nov 24, 2026 10:08 AM CT",
-        "first_leg_iso": "2026-11-24T10:08:33-06:00",
-        "legs": 1,
-        "failed": true,
-        "why": "ambiguous",
-        "groups_tried": [
-          "Leasing"
-        ],
-        "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-        "possible_callers": [
-          "(623) 278-1919",
-          "(636) 673-4955"
-        ],
-        "call_ids": [
-          "1795536513.227829"
-        ]
-      },
-      {
-        "first_leg_ct": "Tue Nov 24, 2026 10:49 AM CT",
-        "first_leg_iso": "2026-11-24T10:49:16-06:00",
-        "legs": 1,
-        "failed": true,
-        "why": "ambiguous",
-        "groups_tried": [
-          "Leasing"
-        ],
-        "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-        "possible_callers": [
-          "(903) 330-9034",
-          "(636) 639-0021"
-        ],
-        "call_ids": [
-          "1795538956.227937"
-        ]
-      },
-      {
-        "first_leg_ct": "Tue Nov 24, 2026 11:27 AM CT",
-        "first_leg_iso": "2026-11-24T11:27:06-06:00",
-        "legs": 1,
-        "failed": true,
-        "why": "ambiguous",
-        "groups_tried": [
-          "Leasing"
-        ],
-        "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-        "possible_callers": [
-          "(636) 275-4803",
-          "(636) 628-7829",
-          "(314) 913-2580"
-        ],
-        "call_ids": [
-          "1795541226.228107"
-        ]
-      },
-      {
-        "first_leg_ct": "Tue Nov 24, 2026 3:15 PM CT",
-        "first_leg_iso": "2026-11-24T15:15:56-06:00",
-        "legs": 2,
-        "failed": true,
-        "why": "ambiguous",
-        "groups_tried": [
-          "Leasing"
-        ],
-        "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer) \u2192 Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-        "possible_callers": [
-          "(954) 703-1625",
-          "(636) 485-3439"
-        ],
-        "call_ids": [
-          "1795554956.228499",
-          "1795554963.228504"
-        ]
-      },
-      {
-        "first_leg_ct": "Tue Nov 24, 2026 4:05 PM CT",
-        "first_leg_iso": "2026-11-24T16:05:25-06:00",
-        "legs": 1,
-        "failed": true,
-        "why": "ambiguous",
-        "groups_tried": [
-          "Leasing"
-        ],
-        "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-        "possible_callers": [
-          "(318) 820-8405",
-          "(636) 295-2674"
-        ],
-        "call_ids": [
-          "1795557925.228606"
-        ]
-      },
       {
         "first_leg_ct": "Wed Nov 25, 2026 2:27 PM CT",
         "first_leg_iso": "2026-11-25T14:27:53-06:00",
@@ -1608,6 +1749,96 @@
         "call_ids": [
           "1796079075.231494"
         ]
+      },
+      {
+        "first_leg_ct": "Tue Dec 1, 2026 12:05 PM CT",
+        "first_leg_iso": "2026-12-01T12:05:11-06:00",
+        "legs": 1,
+        "failed": true,
+        "why": "ambiguous",
+        "groups_tried": [
+          "Leasing"
+        ],
+        "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+        "possible_callers": [
+          "(404) 333-5036",
+          "(314) 575-4544"
+        ],
+        "call_ids": [
+          "1796148311.232186"
+        ]
+      },
+      {
+        "first_leg_ct": "Tue Dec 1, 2026 12:48 PM CT",
+        "first_leg_iso": "2026-12-01T12:48:04-06:00",
+        "legs": 1,
+        "failed": true,
+        "why": "ambiguous",
+        "groups_tried": [
+          "Leasing"
+        ],
+        "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+        "possible_callers": [
+          "(636) 622-2308",
+          "(850) 293-0624"
+        ],
+        "call_ids": [
+          "1796150884.232374"
+        ]
+      },
+      {
+        "first_leg_ct": "Tue Dec 1, 2026 4:34 PM CT",
+        "first_leg_iso": "2026-12-01T16:34:02-06:00",
+        "legs": 1,
+        "failed": true,
+        "why": "ambiguous",
+        "groups_tried": [
+          "Leasing"
+        ],
+        "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+        "possible_callers": [
+          "(314) 780-7021",
+          "(573) 286-9262"
+        ],
+        "call_ids": [
+          "1796164442.232876"
+        ]
+      },
+      {
+        "first_leg_ct": "Tue Dec 1, 2026 4:37 PM CT",
+        "first_leg_iso": "2026-12-01T16:37:12-06:00",
+        "legs": 1,
+        "failed": true,
+        "why": "ambiguous",
+        "groups_tried": [
+          "Leasing"
+        ],
+        "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+        "possible_callers": [
+          "(573) 286-9262",
+          "(563) 499-3942"
+        ],
+        "call_ids": [
+          "1796164632.232921"
+        ]
+      },
+      {
+        "first_leg_ct": "Tue Dec 1, 2026 4:47 PM CT",
+        "first_leg_iso": "2026-12-01T16:47:11-06:00",
+        "legs": 1,
+        "failed": true,
+        "why": "ambiguous",
+        "groups_tried": [
+          "Leasing"
+        ],
+        "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+        "possible_callers": [
+          "(563) 499-3942",
+          "(636) 655-8546"
+        ],
+        "call_ids": [
+          "1796165231.232969"
+        ]
       }
     ],
     "super_log_cross_check": {
@@ -1618,229 +1849,20 @@
       "matched_to_answered_transfer": 0,
       "no_transfer_leg_matched": 0
     },
-    "count": 85,
-    "answered": 59,
+    "count": 91,
+    "answered": 63,
     "by_group": {
-      "Leasing": 75,
+      "Leasing": 80,
       "Direct line \u2014 Junior Ruiz (112)": 4,
       "Maintenance": 3,
       "Direct line \u2014 Rania Lombera (107)": 1,
       "Applications": 1,
-      "Emergency line": 1
+      "Emergency line": 1,
+      "Renewals & Current Resident Issues": 1
     },
     "note": "Failed transfers we could match are in the caller list. Unattributed ones are listed separately because Ultatel only shows Super's number on them."
   },
   "transfer_failed_attempts": [
-    {
-      "caller": "(903) 330-9034",
-      "call_ct": "Tue Nov 24, 2026 11:34 AM CT",
-      "call_iso": "2026-11-24T11:34:21-06:00",
-      "main_call_id": "1795541661.228143",
-      "main_duration": "01:20",
-      "groups_tried": [
-        "Leasing"
-      ],
-      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "went_to_voicemail": false,
-      "leg_call_ids": [
-        "1795541710.228147"
-      ]
-    },
-    {
-      "caller": "(812) 371-0750",
-      "call_ct": "Tue Nov 24, 2026 12:10 PM CT",
-      "call_iso": "2026-11-24T12:10:52-06:00",
-      "main_call_id": "1795543852.228209",
-      "main_duration": "01:11",
-      "groups_tried": [
-        "Leasing"
-      ],
-      "tried": "Lindsay Smith 101 \u2192 voicemail",
-      "went_to_voicemail": true,
-      "leg_call_ids": [
-        "1795543896.228213"
-      ]
-    },
-    {
-      "caller": "(636) 614-8769",
-      "call_ct": "Tue Nov 24, 2026 12:46 PM CT",
-      "call_iso": "2026-11-24T12:46:49-06:00",
-      "main_call_id": "1795546009.228217",
-      "main_duration": "01:35",
-      "groups_tried": [
-        "Leasing"
-      ],
-      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "went_to_voicemail": false,
-      "leg_call_ids": [
-        "1795546052.228221"
-      ]
-    },
-    {
-      "caller": "(636) 485-3439",
-      "call_ct": "Tue Nov 24, 2026 1:07 PM CT",
-      "call_iso": "2026-11-24T13:07:26-06:00",
-      "main_call_id": "1795547246.228260",
-      "main_duration": "02:15",
-      "groups_tried": [
-        "Leasing"
-      ],
-      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "went_to_voicemail": false,
-      "leg_call_ids": [
-        "1795547290.228272"
-      ]
-    },
-    {
-      "caller": "(636) 639-0021",
-      "call_ct": "Tue Nov 24, 2026 2:46 PM CT",
-      "call_iso": "2026-11-24T14:46:45-06:00",
-      "main_call_id": "1795553205.228357",
-      "main_duration": "01:40",
-      "groups_tried": [
-        "Leasing"
-      ],
-      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "went_to_voicemail": false,
-      "leg_call_ids": [
-        "1795553241.228361"
-      ]
-    },
-    {
-      "caller": "(314) 913-2580",
-      "call_ct": "Tue Nov 24, 2026 2:56 PM CT",
-      "call_iso": "2026-11-24T14:56:21-06:00",
-      "main_call_id": "1795553781.228386",
-      "main_duration": "01:13",
-      "groups_tried": [
-        "Leasing"
-      ],
-      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "went_to_voicemail": false,
-      "leg_call_ids": [
-        "1795553820.228392"
-      ]
-    },
-    {
-      "caller": "(314) 913-2580",
-      "call_ct": "Tue Nov 24, 2026 2:57 PM CT",
-      "call_iso": "2026-11-24T14:57:38-06:00",
-      "main_call_id": "1795553858.228414",
-      "main_duration": "01:15",
-      "groups_tried": [
-        "Leasing"
-      ],
-      "tried": "Lindsay Smith 101 (no answer)",
-      "went_to_voicemail": false,
-      "leg_call_ids": [
-        "1795553898.228422"
-      ]
-    },
-    {
-      "caller": "(954) 703-1625",
-      "call_ct": "Tue Nov 24, 2026 2:59 PM CT",
-      "call_iso": "2026-11-24T14:59:43-06:00",
-      "main_call_id": "1795553983.228430",
-      "main_duration": "01:02",
-      "groups_tried": [
-        "Leasing"
-      ],
-      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "went_to_voicemail": false,
-      "leg_call_ids": [
-        "1795554043.228434"
-      ]
-    },
-    {
-      "caller": "(636) 485-3439",
-      "call_ct": "Tue Nov 24, 2026 3:06 PM CT",
-      "call_iso": "2026-11-24T15:06:35-06:00",
-      "main_call_id": "1795554395.228445",
-      "main_duration": "01:10",
-      "groups_tried": [
-        "Leasing"
-      ],
-      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "went_to_voicemail": false,
-      "leg_call_ids": [
-        "1795554432.228449"
-      ]
-    },
-    {
-      "caller": "(636) 485-3439",
-      "call_ct": "Tue Nov 24, 2026 3:08 PM CT",
-      "call_iso": "2026-11-24T15:08:06-06:00",
-      "main_call_id": "1795554486.228468",
-      "main_duration": "01:29",
-      "groups_tried": [
-        "Leasing"
-      ],
-      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "went_to_voicemail": false,
-      "leg_call_ids": [
-        "1795554538.228472"
-      ]
-    },
-    {
-      "caller": "(314) 619-2657",
-      "call_ct": "Tue Nov 24, 2026 3:21 PM CT",
-      "call_iso": "2026-11-24T15:21:47-06:00",
-      "main_call_id": "1795555307.228537",
-      "main_duration": "01:57",
-      "groups_tried": [
-        "Leasing"
-      ],
-      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "went_to_voicemail": false,
-      "leg_call_ids": [
-        "1795555376.228541"
-      ]
-    },
-    {
-      "caller": "(270) 727-9903",
-      "call_ct": "Tue Nov 24, 2026 4:22 PM CT",
-      "call_iso": "2026-11-24T16:22:45-06:00",
-      "main_call_id": "1795558965.228646",
-      "main_duration": "01:33",
-      "groups_tried": [
-        "Leasing"
-      ],
-      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "went_to_voicemail": false,
-      "leg_call_ids": [
-        "1795559024.228650"
-      ]
-    },
-    {
-      "caller": "(270) 727-9903",
-      "call_ct": "Tue Nov 24, 2026 4:26 PM CT",
-      "call_iso": "2026-11-24T16:26:00-06:00",
-      "main_call_id": "1795559160.228669",
-      "main_duration": "01:55",
-      "groups_tried": [
-        "Leasing"
-      ],
-      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "went_to_voicemail": false,
-      "leg_call_ids": [
-        "1795559215.228673"
-      ]
-    },
-    {
-      "caller": "(270) 727-2119",
-      "call_ct": "Tue Nov 24, 2026 5:08 PM CT",
-      "call_iso": "2026-11-24T17:08:18-06:00",
-      "main_call_id": "1795561698.228695",
-      "main_duration": "02:19",
-      "groups_tried": [
-        "Leasing"
-      ],
-      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
-      "went_to_voicemail": false,
-      "leg_call_ids": [
-        "1795561765.228699"
-      ]
-    },
     {
       "caller": "(314) 708-0368",
       "call_ct": "Wed Nov 25, 2026 10:15 AM CT",
@@ -2373,6 +2395,293 @@
       "leg_call_ids": [
         "1796081024.231583",
         "1796081052.231586"
+      ]
+    },
+    {
+      "caller": "(253) 294-4820",
+      "call_ct": "Tue Dec 1, 2026 10:02 AM CT",
+      "call_iso": "2026-12-01T10:02:50-06:00",
+      "main_call_id": "1796140970.231703",
+      "main_duration": "01:15",
+      "groups_tried": [
+        "Renewals & Current Resident Issues"
+      ],
+      "tried": "Mercedes Recio 108 (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796141016.231707"
+      ]
+    },
+    {
+      "caller": "(270) 454-3011",
+      "call_ct": "Tue Dec 1, 2026 10:11 AM CT",
+      "call_iso": "2026-12-01T10:11:29-06:00",
+      "main_call_id": "1796141489.231720",
+      "main_duration": "01:21",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796141537.231724"
+      ]
+    },
+    {
+      "caller": "(314) 708-0368",
+      "call_ct": "Tue Dec 1, 2026 10:13 AM CT",
+      "call_iso": "2026-12-01T10:13:46-06:00",
+      "main_call_id": "1796141626.231743",
+      "main_duration": "01:44",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Stacey Demos 102 (no answer) \u2192 Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796141668.231747",
+        "1796141698.231750"
+      ]
+    },
+    {
+      "caller": "(636) 383-3681",
+      "call_ct": "Tue Dec 1, 2026 10:21 AM CT",
+      "call_iso": "2026-12-01T10:21:14-06:00",
+      "main_call_id": "1796142074.231790",
+      "main_duration": "02:14",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796142148.231794"
+      ]
+    },
+    {
+      "caller": "(314) 441-9189",
+      "call_ct": "Tue Dec 1, 2026 10:44 AM CT",
+      "call_iso": "2026-12-01T10:44:25-06:00",
+      "main_call_id": "1796143465.231891",
+      "main_duration": "01:13",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Stacey Demos 102 (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796143507.231897"
+      ]
+    },
+    {
+      "caller": "(573) 941-9941",
+      "call_ct": "Tue Dec 1, 2026 12:26 PM CT",
+      "call_iso": "2026-12-01T12:26:25-06:00",
+      "main_call_id": "1796149585.232290",
+      "main_duration": "01:01",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796149618.232294"
+      ]
+    },
+    {
+      "caller": "(573) 941-9941",
+      "call_ct": "Tue Dec 1, 2026 12:27 PM CT",
+      "call_iso": "2026-12-01T12:27:40-06:00",
+      "main_call_id": "1796149660.232313",
+      "main_duration": "00:58",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796149692.232322"
+      ]
+    },
+    {
+      "caller": "(314) 691-6804",
+      "call_ct": "Tue Dec 1, 2026 1:11 PM CT",
+      "call_iso": "2026-12-01T13:11:28-06:00",
+      "main_call_id": "1796152288.232397",
+      "main_duration": "01:17",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796152330.232401"
+      ]
+    },
+    {
+      "caller": "(270) 454-3011",
+      "call_ct": "Tue Dec 1, 2026 1:51 PM CT",
+      "call_iso": "2026-12-01T13:51:07-06:00",
+      "main_call_id": "1796154667.232481",
+      "main_duration": "01:15",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796154710.232485"
+      ]
+    },
+    {
+      "caller": "(636) 706-9552",
+      "call_ct": "Tue Dec 1, 2026 1:53 PM CT",
+      "call_iso": "2026-12-01T13:53:39-06:00",
+      "main_call_id": "1796154819.232504",
+      "main_duration": "01:35",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796154869.232508"
+      ]
+    },
+    {
+      "caller": "(636) 439-9301",
+      "call_ct": "Tue Dec 1, 2026 2:16 PM CT",
+      "call_iso": "2026-12-01T14:16:40-06:00",
+      "main_call_id": "1796156200.232539",
+      "main_duration": "01:28",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Lindsay Smith 101 (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796156234.232543"
+      ]
+    },
+    {
+      "caller": "(314) 780-7021",
+      "call_ct": "Tue Dec 1, 2026 2:41 PM CT",
+      "call_iso": "2026-12-01T14:41:37-06:00",
+      "main_call_id": "1796157697.232563",
+      "main_duration": "01:31",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Lindsay Smith 101 (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796157738.232567"
+      ]
+    },
+    {
+      "caller": "(724) 797-3612",
+      "call_ct": "Tue Dec 1, 2026 2:43 PM CT",
+      "call_iso": "2026-12-01T14:43:15-06:00",
+      "main_call_id": "1796157795.232575",
+      "main_duration": "01:52",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796157856.232579"
+      ]
+    },
+    {
+      "caller": "(724) 797-3612",
+      "call_ct": "Tue Dec 1, 2026 3:03 PM CT",
+      "call_iso": "2026-12-01T15:03:15-06:00",
+      "main_call_id": "1796158995.232651",
+      "main_duration": "01:19",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796159043.232655"
+      ]
+    },
+    {
+      "caller": "(314) 913-2580",
+      "call_ct": "Tue Dec 1, 2026 4:18 PM CT",
+      "call_iso": "2026-12-01T16:18:02-06:00",
+      "main_call_id": "1796163482.232808",
+      "main_duration": "02:59",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Lindsay Smith 101 \u2192 voicemail \u2192 Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "went_to_voicemail": true,
+      "leg_call_ids": [
+        "1796163522.232812",
+        "1796163577.232814"
+      ]
+    },
+    {
+      "caller": "(417) 291-0802",
+      "call_ct": "Tue Dec 1, 2026 4:24 PM CT",
+      "call_iso": "2026-12-01T16:24:48-06:00",
+      "main_call_id": "1796163888.232833",
+      "main_duration": "01:18",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796163933.232837"
+      ]
+    },
+    {
+      "caller": "(314) 780-7021",
+      "call_ct": "Tue Dec 1, 2026 4:32 PM CT",
+      "call_iso": "2026-12-01T16:32:27-06:00",
+      "main_call_id": "1796164347.232856",
+      "main_duration": "02:06",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Lindsay Smith 101 (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796164388.232866"
+      ]
+    },
+    {
+      "caller": "(979) 479-2446",
+      "call_ct": "Tue Dec 1, 2026 4:51 PM CT",
+      "call_iso": "2026-12-01T16:51:23-06:00",
+      "main_call_id": "1796165483.233000",
+      "main_duration": "01:39",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796165525.233004"
+      ]
+    },
+    {
+      "caller": "(636) 251-2430",
+      "call_ct": "Tue Dec 1, 2026 5:26 PM CT",
+      "call_iso": "2026-12-01T17:26:54-06:00",
+      "main_call_id": "1796167614.233035",
+      "main_duration": "03:09",
+      "groups_tried": [
+        "Leasing"
+      ],
+      "tried": "Leasing ring group 615 (rang 101, 102, 110) (no answer)",
+      "went_to_voicemail": false,
+      "leg_call_ids": [
+        "1796167705.233039"
       ]
     }
   ]

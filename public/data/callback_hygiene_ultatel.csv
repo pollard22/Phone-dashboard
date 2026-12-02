@@ -3,26 +3,29 @@ Unique callers with ≥1 inbound NO ANSWER and no company OUT-Bound within 24h (
 
 Verification summary (exact from this rebuild)
 Check,Count
-Unique no-callback callers (24h rule) / Action-list callers checked,10
+Unique no-callback callers (24h rule) / Action-list callers checked,12
 False positives (had outbound within 24h) — should be 0,0
-Never dialed by company in this export,1
-On 24h list but company dialed earlier in the week only,6
+Never dialed by company in this export,2
+On 24h list but company dialed earlier in the week only,7
 On 24h list but company dialed later than 24h after last miss,3
 
-Action list (10 unique no-callback callers)
+Action list (12 unique no-callback callers)
 Priority,Caller,Missed attempts,Last miss (PT),First miss (PT),On Super open list?,Super note,Likely path,Last extension tried,Main number DID?,AI ring group in path?,Window still open?,Last Call ID,What to do
 1,(615) 751-7779,3,Mon Nov 30 9:49 AM,Mon Nov 30 9:47 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796060955.230589,Return call — no Ultatel outbound within 24h of last miss
 2,(308) 233-2462,2,Fri Nov 27 2:20 PM,Fri Nov 27 2:16 PM,No,,Other DID / extension path,104 — Jermale(Mel) Stovall,No,No,No,1795818026.229721,Return call — no Ultatel outbound within 24h of last miss
-3,(314) 934-7114,1,Mon Nov 30 2:14 PM,Mon Nov 30 2:14 PM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796076893.231375,Return call — no Ultatel outbound within 24h of last miss
-4,(910) 479-6121,1,Mon Nov 30 11:09 AM,Mon Nov 30 11:09 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796065755.230820,Return call — no Ultatel outbound within 24h of last miss
-5,(318) 820-8405,1,Sat Nov 28 7:17 AM,Sat Nov 28 7:17 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1795879024.229728,"Review whether Super already messaged; if not, return call"
-6,(636) 384-2070,1,Fri Nov 27 1:58 PM,Fri Nov 27 1:58 PM,No,,Other DID / extension path,101 — Lindsay Smith,No,No,No,1795816716.229698,Return call — no Ultatel outbound within 24h of last miss
-7,(816) 786-2893,1,Fri Nov 27 11:38 AM,Fri Nov 27 11:38 AM,No,,Other DID / extension path,104 — Jermale(Mel) Stovall,No,No,No,1795808329.229667,Return call — no Ultatel outbound within 24h of last miss
-8,(636) 378-8014,1,Wed Nov 25 2:02 PM,Wed Nov 25 2:02 PM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1795644173.229441,Return call — no Ultatel outbound within 24h of last miss
-9,(557) 214-7463,1,Wed Nov 25 11:30 AM,Wed Nov 25 11:30 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1795635046.229200,Return call — no Ultatel outbound within 24h of last miss
-10,(903) 331-4888,1,Wed Nov 25 11:19 AM,Wed Nov 25 11:19 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1795634372.229170,Return call — no Ultatel outbound within 24h of last miss
+3,(404) 333-5036,1,Tue Dec 1 10:27 AM,Tue Dec 1 10:27 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796149663.232317,Return call — no Ultatel outbound within 24h of last miss
+4,(402) 359-0452,1,Tue Dec 1 9:52 AM,Tue Dec 1 9:52 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796147535.232102,"Review whether Super already messaged; if not, return call"
+5,(314) 934-7114,1,Mon Nov 30 2:14 PM,Mon Nov 30 2:14 PM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796076893.231375,Return call — no Ultatel outbound within 24h of last miss
+6,(910) 479-6121,1,Mon Nov 30 11:09 AM,Mon Nov 30 11:09 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796065755.230820,Return call — no Ultatel outbound within 24h of last miss
+7,(318) 820-8405,1,Sat Nov 28 7:17 AM,Sat Nov 28 7:17 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1795879024.229728,"Review whether Super already messaged; if not, return call"
+8,(636) 384-2070,1,Fri Nov 27 1:58 PM,Fri Nov 27 1:58 PM,No,,Other DID / extension path,101 — Lindsay Smith,No,No,No,1795816716.229698,Return call — no Ultatel outbound within 24h of last miss
+9,(816) 786-2893,1,Fri Nov 27 11:38 AM,Fri Nov 27 11:38 AM,No,,Other DID / extension path,104 — Jermale(Mel) Stovall,No,No,No,1795808329.229667,Return call — no Ultatel outbound within 24h of last miss
+10,(636) 378-8014,1,Wed Nov 25 2:02 PM,Wed Nov 25 2:02 PM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1795644173.229441,Return call — no Ultatel outbound within 24h of last miss
+11,(557) 214-7463,1,Wed Nov 25 11:30 AM,Wed Nov 25 11:30 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1795635046.229200,Return call — no Ultatel outbound within 24h of last miss
+12,(903) 331-4888,1,Wed Nov 25 11:19 AM,Wed Nov 25 11:19 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1795634372.229170,Return call — no Ultatel outbound within 24h of last miss
 
-"Never dialed (verified) — 1 callers with zero company OUT-Bound in the Nov 24–30, 2026 Ultatel export"
-Note: this is the stricter bar inside the 10. The other 9 were dialed at some other time in the week (too early or >24h late).
+"Never dialed (verified) — 2 callers with zero company OUT-Bound in the Nov 25–Dec 1, 2026 Ultatel export"
+Note: this is the stricter bar inside the 12. The other 10 were dialed at some other time in the week (too early or >24h late).
 Caller,Missed attempts,Last miss (PT),On Super open list?,Verification
+(402) 359-0452,1,Tue Dec 1 9:52 AM,No,Verified never dialed in this export
 (636) 384-2070,1,Fri Nov 27 1:58 PM,No,Verified never dialed in this export
