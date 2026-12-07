@@ -1,6 +1,4 @@
 Caller,Call time (CT),Groups tried,What Super tried,Went to voicemail,Main Call ID,Transfer leg Call IDs,Attributed
-(318) 820-8405,"Sat Nov 28, 2026 11:56 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1795888587.229826,1795888620.229832,Yes
-(636) 358-8827,"Sat Nov 28, 2026 2:21 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1795897318.230033,1795897365.230037,Yes
 (270) 727-9903,"Mon Nov 30, 2026 10:09 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796054976.230259,1796055031.230269,Yes
 (314) 441-9189,"Mon Nov 30, 2026 10:13 AM CT",Leasing,"Stacey Demos 102 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796055205.230297,"1796055254.230301,1796055283.230304",Yes
 (314) 708-0368,"Mon Nov 30, 2026 10:30 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796056215.230344,1796056299.230348,Yes
@@ -87,3 +85,6 @@ Caller,Call time (CT),Groups tried,What Super tried,Went to voicemail,Main Call 
 (708) 412-0850,"Fri Dec 4, 2026 4:38 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796423880.237119,1796423944.237123,Yes
 (417) 291-0802,"Fri Dec 4, 2026 4:51 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796424680.237148,1796424733.237152,Yes
 (417) 291-0802,"Fri Dec 4, 2026 4:52 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796424777.237171,1796424818.237175,Yes
+(636) 297-6853,"Sat Dec 5, 2026 4:13 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796508823.237379,1796508888.237383,Yes
+(636) 445-6044,"Sun Dec 6, 2026 12:27 PM CT","Applications, Leasing","Alex Pollard 106 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796581631.237440,"1796581748.237444,1796581776.237449",Yes
+(636) 445-6044,"Sun Dec 6, 2026 12:41 PM CT","Applications, Leasing","Alex Pollard 106 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796582492.237470,"1796582649.237474,1796582677.237479",Yes
