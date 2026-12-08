@@ -3,28 +3,28 @@ Unique callers with ≥1 inbound NO ANSWER and no company OUT-Bound within 24h (
 
 Verification summary (exact from this rebuild)
 Check,Count
-Unique no-callback callers (24h rule) / Action-list callers checked,8
+Unique no-callback callers (24h rule) / Action-list callers checked,9
 False positives (had outbound within 24h) — should be 0,0
-Never dialed by company in this export,5
-On 24h list but company dialed earlier in the week only,2
+Never dialed by company in this export,4
+On 24h list but company dialed earlier in the week only,4
 On 24h list but company dialed later than 24h after last miss,1
 
-Action list (8 unique no-callback callers)
+Action list (9 unique no-callback callers)
 Priority,Caller,Missed attempts,Last miss (PT),First miss (PT),On Super open list?,Super note,Likely path,Last extension tried,Main number DID?,AI ring group in path?,Window still open?,Last Call ID,What to do
-1,(615) 751-7779,3,Mon Nov 30 9:49 AM,Mon Nov 30 9:47 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796060955.230589,Return call — no Ultatel outbound within 24h of last miss
-2,(417) 291-0802,1,Fri Dec 4 11:57 AM,Fri Dec 4 11:57 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796414249.236758,"Review whether Super already messaged; if not, return call"
-3,(636) 293-2216,1,Thu Dec 3 8:44 AM,Thu Dec 3 8:44 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796316241.234653,"Review whether Super already messaged; if not, return call"
-4,(816) 398-3591,1,Wed Dec 2 11:49 AM,Wed Dec 2 11:49 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796240992.234012,Return call — no Ultatel outbound within 24h of last miss
-5,(321) 446-1260,1,Wed Dec 2 7:41 AM,Wed Dec 2 7:41 AM,No,,Other DID / extension path,106 — Alex Pollard,No,No,No,1796226091.233193,Return call — no Ultatel outbound within 24h of last miss
-6,(402) 359-0452,1,Tue Dec 1 9:52 AM,Tue Dec 1 9:52 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796147535.232102,"Review whether Super already messaged; if not, return call"
-7,(314) 934-7114,1,Mon Nov 30 2:14 PM,Mon Nov 30 2:14 PM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796076893.231375,Return call — no Ultatel outbound within 24h of last miss
-8,(910) 479-6121,1,Mon Nov 30 11:09 AM,Mon Nov 30 11:09 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796065755.230820,Return call — no Ultatel outbound within 24h of last miss
+1,(636) 383-6081,2,Mon Dec 7 1:59 PM,Mon Dec 7 12:30 PM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796680756.238864,Return call — no Ultatel outbound within 24h of last miss
+2,(217) 316-5721,1,Mon Dec 7 11:52 AM,Mon Dec 7 11:52 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796673164.238473,"Review whether Super already messaged; if not, return call"
+3,(636) 358-5462,1,Mon Dec 7 9:44 AM,Mon Dec 7 9:44 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796665477.238096,Return call — no Ultatel outbound within 24h of last miss
+4,(636) 297-6853,1,Mon Dec 7 8:15 AM,Mon Dec 7 8:15 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796660102.237593,Return call — no Ultatel outbound within 24h of last miss
+5,(417) 291-0802,1,Fri Dec 4 11:57 AM,Fri Dec 4 11:57 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796414249.236758,"Review whether Super already messaged; if not, return call"
+6,(636) 293-2216,1,Thu Dec 3 8:44 AM,Thu Dec 3 8:44 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796316241.234653,"Review whether Super already messaged; if not, return call"
+7,(816) 398-3591,1,Wed Dec 2 11:49 AM,Wed Dec 2 11:49 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796240992.234012,Return call — no Ultatel outbound within 24h of last miss
+8,(321) 446-1260,1,Wed Dec 2 7:41 AM,Wed Dec 2 7:41 AM,No,,Other DID / extension path,106 — Alex Pollard,No,No,No,1796226091.233193,Return call — no Ultatel outbound within 24h of last miss
+9,(402) 359-0452,1,Tue Dec 1 9:52 AM,Tue Dec 1 9:52 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796147535.232102,"Review whether Super already messaged; if not, return call"
 
-"Never dialed (verified) — 5 callers with zero company OUT-Bound in the Nov 30–Dec 6, 2026 Ultatel export"
-Note: this is the stricter bar inside the 8. The other 3 were dialed at some other time in the week (too early or >24h late).
+"Never dialed (verified) — 4 callers with zero company OUT-Bound in the Dec 1–7, 2026 Ultatel export"
+Note: this is the stricter bar inside the 9. The other 5 were dialed at some other time in the week (too early or >24h late).
 Caller,Missed attempts,Last miss (PT),On Super open list?,Verification
+(217) 316-5721,1,Mon Dec 7 11:52 AM,No,Verified never dialed in this export
 (636) 293-2216,1,Thu Dec 3 8:44 AM,No,Verified never dialed in this export
 (321) 446-1260,1,Wed Dec 2 7:41 AM,No,Verified never dialed in this export
 (402) 359-0452,1,Tue Dec 1 9:52 AM,No,Verified never dialed in this export
-(314) 934-7114,1,Mon Nov 30 2:14 PM,No,Verified never dialed in this export
-(910) 479-6121,1,Mon Nov 30 11:09 AM,No,Verified never dialed in this export
