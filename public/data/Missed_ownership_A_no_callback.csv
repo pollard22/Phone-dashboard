@@ -1,4 +1,11 @@
 Caller,Miss datetime (PT),Who should have taken it,Ring group / DID / Description,Outcome,Called back in 24h?,Message taken?,Super handoff / open-loop note,AI path?,Call ID
+(732) 666-4485,2026-12-08 4:24 PM,112 — Junior Ruiz,3146958332 / Junior Ruiz,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796775874.240368
+(360) 789-6367,2026-12-08 2:48 PM,104 — Jermale(Mel) Stovall,3146901210 / Emergency-Main Line,NO ANSWER,No,Unknown (Ultatel has no message flag),(Super Action Required),No,1796770112.240363
+(360) 789-6367,2026-12-08 2:12 PM,104 — Jermale(Mel) Stovall,3146901210 / Emergency-Main Line,NO ANSWER,No,Unknown (Ultatel has no message flag),(Super Action Required),No,1796767958.240297
+(314) 960-7896,2026-12-08 11:06 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796756806.239761
+(217) 653-1620,2026-12-08 10:53 AM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1796755988.239728
+(636) 383-6081,2026-12-08 7:16 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796743002.239194
+(636) 383-6081,2026-12-08 7:13 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796742831.239169
 (636) 383-6081,2026-12-07 1:59 PM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796680756.238864
 (636) 383-6081,2026-12-07 12:30 PM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796675402.238590
 (217) 316-5721,2026-12-07 11:52 AM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1796673164.238473
@@ -8,4 +15,3 @@ Caller,Miss datetime (PT),Who should have taken it,Ring group / DID / Descriptio
 (636) 293-2216,2026-12-03 8:44 AM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1796316241.234653
 (816) 398-3591,2026-12-02 11:49 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796240992.234012
 (321) 446-1260,2026-12-02 7:41 AM,106 — Alex Pollard,3146901199 / Alex Pollard,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796226091.233193
-(402) 359-0452,2026-12-01 9:52 AM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1796147535.232102
