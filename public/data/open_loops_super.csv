@@ -1,13 +1,12 @@
 Open loops (Super) — Action Required
 Definition = unresolved Action Required after failed transfer or message-taken. Source: web-dashboard/deploy-pack-2026-11-03g/super-window-note.txt
-Total: 23 | Overlap with Ultatel no-callback: 0 | Super-only: 23
+Total: 23 | Overlap with Ultatel no-callback: 1 | Super-only: 22
 
 Caller,Super open-loop note / handoff scenario,In Ultatel no-callback list?,Ultatel miss attempts,Last Ultatel miss (PT)
 (314) 280-3848,(Super Action Required),No,—,—
 (314) 303-5300,(Super Action Required),No,—,—
 (314) 308-8971,(Super Action Required),No,—,—
 (314) 629-1116,(Super Action Required),No,—,—
-(360) 789-6367,(Super Action Required),No,—,—
 (573) 225-0686,(Super Action Required),No,—,—
 (573) 508-8249,(Super Action Required),No,—,—
 (573) 899-3385,(Super Action Required),No,—,—
@@ -26,3 +25,4 @@ Caller,Super open-loop note / handoff scenario,In Ultatel no-callback list?,Ulta
 (812) 340-4151,(Super Action Required),No,—,—
 (832) 421-0447,(Super Action Required),No,—,—
 (872) 320-2911,(Super Action Required),No,—,—
+(360) 789-6367,(Super Action Required),Yes,2,Tue Dec 8 2:48 PM
