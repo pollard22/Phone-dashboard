@@ -3,30 +3,30 @@ Unique callers with ≥1 inbound NO ANSWER and no company OUT-Bound within 24h (
 
 Verification summary (exact from this rebuild)
 Check,Count
-Unique no-callback callers (24h rule) / Action-list callers checked,11
+Unique no-callback callers (24h rule) / Action-list callers checked,12
 False positives (had outbound within 24h) — should be 0,0
-Never dialed by company in this export,4
-On 24h list but company dialed earlier in the week only,5
-On 24h list but company dialed later than 24h after last miss,2
+Never dialed by company in this export,3
+On 24h list but company dialed earlier in the week only,6
+On 24h list but company dialed later than 24h after last miss,3
 
-Action list (11 unique no-callback callers)
+Action list (12 unique no-callback callers)
 Priority,Caller,Missed attempts,Last miss (PT),First miss (PT),On Super open list?,Super note,Likely path,Last extension tried,Main number DID?,AI ring group in path?,Window still open?,Last Call ID,What to do
 1,(360) 789-6367,2,Tue Dec 8 2:48 PM,Tue Dec 8 2:12 PM,Yes,(Super Action Required),Other DID / extension path,104 — Jermale(Mel) Stovall,No,No,No,1796770112.240363,Already on Super Action Required — confirm callback there first
 2,(636) 383-6081,4,Tue Dec 8 7:16 AM,Mon Dec 7 12:30 PM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796743002.239194,Return call — no Ultatel outbound within 24h of last miss
-3,(314) 624-2122,1,Wed Dec 9 5:22 PM,Wed Dec 9 5:22 PM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796865751.241170,Return call — no Ultatel outbound within 24h of last miss
-4,(209) 261-1356,1,Wed Dec 9 2:34 PM,Wed Dec 9 2:34 PM,No,,Other DID / extension path,102 — Stacey Demos,No,No,No,1796855656.241021,Return call — no Ultatel outbound within 24h of last miss
-5,(314) 960-7896,1,Tue Dec 8 11:06 AM,Tue Dec 8 11:06 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796756806.239761,Return call — no Ultatel outbound within 24h of last miss
-6,(217) 653-1620,1,Tue Dec 8 10:53 AM,Tue Dec 8 10:53 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796755988.239728,"Review whether Super already messaged; if not, return call"
-7,(217) 316-5721,1,Mon Dec 7 11:52 AM,Mon Dec 7 11:52 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796673164.238473,"Review whether Super already messaged; if not, return call"
-8,(636) 358-5462,1,Mon Dec 7 9:44 AM,Mon Dec 7 9:44 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796665477.238096,Return call — no Ultatel outbound within 24h of last miss
-9,(636) 297-6853,1,Mon Dec 7 8:15 AM,Mon Dec 7 8:15 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796660102.237593,Return call — no Ultatel outbound within 24h of last miss
-10,(417) 291-0802,1,Fri Dec 4 11:57 AM,Fri Dec 4 11:57 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796414249.236758,"Review whether Super already messaged; if not, return call"
-11,(636) 293-2216,1,Thu Dec 3 8:44 AM,Thu Dec 3 8:44 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796316241.234653,"Review whether Super already messaged; if not, return call"
+3,(917) 946-8707,1,Thu Dec 10 11:12 AM,Thu Dec 10 11:12 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796929977.242286,Return call — no Ultatel outbound within 24h of last miss
+4,(352) 871-2136,1,Thu Dec 10 9:42 AM,Thu Dec 10 9:42 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796924552.241741,Return call — no Ultatel outbound within 24h of last miss
+5,(314) 624-2122,1,Wed Dec 9 5:22 PM,Wed Dec 9 5:22 PM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796865751.241170,Return call — no Ultatel outbound within 24h of last miss
+6,(209) 261-1356,1,Wed Dec 9 2:34 PM,Wed Dec 9 2:34 PM,No,,Other DID / extension path,102 — Stacey Demos,No,No,No,1796855656.241021,Return call — no Ultatel outbound within 24h of last miss
+7,(314) 960-7896,1,Tue Dec 8 11:06 AM,Tue Dec 8 11:06 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796756806.239761,Return call — no Ultatel outbound within 24h of last miss
+8,(217) 653-1620,1,Tue Dec 8 10:53 AM,Tue Dec 8 10:53 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796755988.239728,"Review whether Super already messaged; if not, return call"
+9,(217) 316-5721,1,Mon Dec 7 11:52 AM,Mon Dec 7 11:52 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796673164.238473,"Review whether Super already messaged; if not, return call"
+10,(636) 358-5462,1,Mon Dec 7 9:44 AM,Mon Dec 7 9:44 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796665477.238096,Return call — no Ultatel outbound within 24h of last miss
+11,(636) 297-6853,1,Mon Dec 7 8:15 AM,Mon Dec 7 8:15 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1796660102.237593,Return call — no Ultatel outbound within 24h of last miss
+12,(417) 291-0802,1,Fri Dec 4 11:57 AM,Fri Dec 4 11:57 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1796414249.236758,"Review whether Super already messaged; if not, return call"
 
-"Never dialed (verified) — 4 callers with zero company OUT-Bound in the Dec 3–9, 2026 Ultatel export"
-Note: this is the stricter bar inside the 11. The other 7 were dialed at some other time in the week (too early or >24h late).
+"Never dialed (verified) — 3 callers with zero company OUT-Bound in the Dec 4–10, 2026 Ultatel export"
+Note: this is the stricter bar inside the 12. The other 9 were dialed at some other time in the week (too early or >24h late).
 Caller,Missed attempts,Last miss (PT),On Super open list?,Verification
 (360) 789-6367,2,Tue Dec 8 2:48 PM,Yes,Verified never dialed in this export
 (209) 261-1356,1,Wed Dec 9 2:34 PM,No,Verified never dialed in this export
 (217) 316-5721,1,Mon Dec 7 11:52 AM,No,Verified never dialed in this export
-(636) 293-2216,1,Thu Dec 3 8:44 AM,No,Verified never dialed in this export
