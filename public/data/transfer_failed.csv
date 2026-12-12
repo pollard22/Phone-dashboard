@@ -1,21 +1,4 @@
 Caller,Call time (CT),Groups tried,What Super tried,Went to voicemail,Main Call ID,Transfer leg Call IDs,Attributed
-(417) 291-0802,"Fri Dec 4, 2026 11:49 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796406594.236227,1796406627.236231,Yes
-(417) 291-0802,"Fri Dec 4, 2026 11:50 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796406656.236294,1796406688.236298,Yes
-(417) 291-0802,"Fri Dec 4, 2026 11:52 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796406721.236361,1796406756.236365,Yes
-(417) 291-0802,"Fri Dec 4, 2026 11:53 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796406829.236434,1796406866.236438,Yes
-(727) 408-2166,"Fri Dec 4, 2026 1:16 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796411813.236723,1796411848.236727,Yes
-(314) 363-0204,"Fri Dec 4, 2026 2:16 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796415361.236814,1796415432.236818,Yes
-(417) 291-0802,"Fri Dec 4, 2026 2:36 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796416577.236876,1796416610.236880,Yes
-(573) 864-2202,"Fri Dec 4, 2026 2:58 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796417902.236899,1796417954.236903,Yes
-(678) 849-6814,"Fri Dec 4, 2026 3:01 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796418066.236922,1796418104.236926,Yes
-(417) 291-0802,"Fri Dec 4, 2026 3:13 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796418792.236995,1796418914.237003,Yes
-(417) 291-0802,"Fri Dec 4, 2026 3:18 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796419128.237012,1796419173.237016,Yes
-(314) 834-5845,"Fri Dec 4, 2026 3:46 PM CT",Applications,Alex Pollard 106 (no answer),No,1796420818.237060,1796420868.237064,Yes
-(314) 834-5845,"Fri Dec 4, 2026 3:49 PM CT",Direct line — Rania Lombera (107),Rania Lombera 107 (no answer),No,1796420969.237079,1796421016.237083,Yes
-(708) 412-0850,"Fri Dec 4, 2026 4:05 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796421911.237096,1796421958.237100,Yes
-(708) 412-0850,"Fri Dec 4, 2026 4:38 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796423880.237119,1796423944.237123,Yes
-(417) 291-0802,"Fri Dec 4, 2026 4:51 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796424680.237148,1796424733.237152,Yes
-(417) 291-0802,"Fri Dec 4, 2026 4:52 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796424777.237171,1796424818.237175,Yes
 (636) 297-6853,"Sat Dec 5, 2026 4:13 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796508823.237379,1796508888.237383,Yes
 (636) 445-6044,"Sun Dec 6, 2026 12:27 PM CT","Applications, Leasing","Alex Pollard 106 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796581631.237440,"1796581748.237444,1796581776.237449",Yes
 (636) 445-6044,"Sun Dec 6, 2026 12:41 PM CT","Applications, Leasing","Alex Pollard 106 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796582492.237470,"1796582649.237474,1796582677.237479",Yes
@@ -62,3 +45,7 @@ Caller,Call time (CT),Groups tried,What Super tried,Went to voicemail,Main Call 
 (573) 470-2956,"Thu Dec 10, 2026 4:15 PM CT",Leasing,"Stacey Demos 102 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796940907.242914,"1796940953.242918,1796940983.242921",Yes
 (336) 333-8104,"Thu Dec 10, 2026 4:23 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796941420.242950,1796941492.242954,Yes
 (757) 621-1102,"Thu Dec 10, 2026 4:51 PM CT",Renewals & Current Resident Issues,Mercedes Recio 108 (no answer),No,1796943105.243172,1796943145.243177,Yes
+(636) 358-7314,"Fri Dec 11, 2026 10:55 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797008100.243637,1797008150.243648,Yes
+(636) 734-4685,"Fri Dec 11, 2026 11:04 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797008651.243671,1797008697.243675,Yes
+(636) 318-6256,"Fri Dec 11, 2026 2:58 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797022696.244102,1797022775.244106,Yes
+(314) 518-5841,"Fri Dec 11, 2026 4:32 PM CT","Renewals & Current Resident Issues, Maintenance or Renewals (Tiffany 100)",Mercedes Recio 108 (no answer) → Tiffany Recktenwald 100 (no answer),No,1797028326.244186,"1797028364.244190,1797028392.244195",Yes
