@@ -1,4 +1,5 @@
 Caller,Miss datetime (PT),Who should have taken it,Ring group / DID / Description,Outcome,Called back in 24h?,Message taken?,Super handoff / open-loop note,AI path?,Call ID
+(636) 248-6703,2026-12-12 8:11 AM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1797091894.244266
 (954) 501-7439,2026-12-11 1:27 PM,106 — Alex Pollard,3146901199 / Alex Pollard,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1797024437.244168
 (605) 691-1131,2026-12-11 12:08 PM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1797019698.244038
 (770) 940-2041,2026-12-11 10:23 AM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1797013384.243867

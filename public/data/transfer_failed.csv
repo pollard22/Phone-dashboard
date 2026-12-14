@@ -1,7 +1,4 @@
 Caller,Call time (CT),Groups tried,What Super tried,Went to voicemail,Main Call ID,Transfer leg Call IDs,Attributed
-(636) 297-6853,"Sat Dec 5, 2026 4:13 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796508823.237379,1796508888.237383,Yes
-(636) 445-6044,"Sun Dec 6, 2026 12:27 PM CT","Applications, Leasing","Alex Pollard 106 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796581631.237440,"1796581748.237444,1796581776.237449",Yes
-(636) 445-6044,"Sun Dec 6, 2026 12:41 PM CT","Applications, Leasing","Alex Pollard 106 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796582492.237470,"1796582649.237474,1796582677.237479",Yes
 (573) 880-2399,"Mon Dec 7, 2026 10:59 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796662794.237787,1796662886.237828,Yes
 (636) 240-2000,"Mon Dec 7, 2026 11:22 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1796664174.237999,1796664213.238006,Yes
 (636) 312-8007,"Mon Dec 7, 2026 12:07 PM CT",Maintenance or Renewals (Tiffany 100),Tiffany Recktenwald 100 (no answer),No,1796666851.238174,1796666897.238178,Yes
@@ -49,3 +46,10 @@ Caller,Call time (CT),Groups tried,What Super tried,Went to voicemail,Main Call 
 (636) 734-4685,"Fri Dec 11, 2026 11:04 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797008651.243671,1797008697.243675,Yes
 (636) 318-6256,"Fri Dec 11, 2026 2:58 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797022696.244102,1797022775.244106,Yes
 (314) 518-5841,"Fri Dec 11, 2026 4:32 PM CT","Renewals & Current Resident Issues, Maintenance or Renewals (Tiffany 100)",Mercedes Recio 108 (no answer) → Tiffany Recktenwald 100 (no answer),No,1797028326.244186,"1797028364.244190,1797028392.244195",Yes
+(573) 518-8664,"Sat Dec 12, 2026 11:10 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797095403.244314,1797095440.244318,Yes
+(573) 518-8664,"Sat Dec 12, 2026 11:11 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797095501.244337,1797095544.244341,Yes
+(636) 466-3959,"Sat Dec 12, 2026 11:19 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797095991.244367,1797096039.244371,Yes
+(309) 779-8003,"Sat Dec 12, 2026 12:04 PM CT","Direct line — Junior Ruiz (112), Leasing","Junior Ruiz 112 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797098677.244390,"1797098720.244394,1797098750.244397",Yes
+(636) 466-3959,"Sat Dec 12, 2026 12:13 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797099198.244416,1797099231.244420,Yes
+(314) 297-8332,"Sat Dec 12, 2026 12:43 PM CT",Maintenance or Renewals (Tiffany 100),Tiffany Recktenwald 100 (no answer),No,1797101017.244448,1797101088.244452,Yes
+(631) 552-1318,"Sat Dec 12, 2026 1:19 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797103195.244495,1797103227.244499,Yes
