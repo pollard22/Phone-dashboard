@@ -1,4 +1,7 @@
 Caller,Miss datetime (PT),Who should have taken it,Ring group / DID / Description,Outcome,Called back in 24h?,Message taken?,Super handoff / open-loop note,AI path?,Call ID
+(573) 308-5312,2026-12-15 10:17 AM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1797358675.246359
+(557) 239-6515,2026-12-15 9:55 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1797357327.246320
+(557) 239-6515,2026-12-15 8:22 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1797351725.246077
 (314) 648-1660,2026-12-14 2:09 PM,101 — Lindsay Smith,3146265228 / &#34;615&#34; Ring group,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1797286140.245665
 (636) 497-9437,2026-12-14 8:06 AM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1797264382.244761
 (636) 201-8904,2026-12-14 7:29 AM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1797262178.244669
@@ -11,9 +14,3 @@ Caller,Miss datetime (PT),Who should have taken it,Ring group / DID / Descriptio
 (352) 871-2136,2026-12-10 9:42 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796924552.241741
 (314) 624-2122,2026-12-09 5:22 PM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796865751.241170
 (209) 261-1356,2026-12-09 2:34 PM,102 — Stacey Demos,3146901020 / Stacey Demos,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796855656.241021
-(360) 789-6367,2026-12-08 2:48 PM,104 — Jermale(Mel) Stovall,3146901210 / Emergency-Main Line,NO ANSWER,No,Unknown (Ultatel has no message flag),(Super Action Required),No,1796770112.240363
-(360) 789-6367,2026-12-08 2:12 PM,104 — Jermale(Mel) Stovall,3146901210 / Emergency-Main Line,NO ANSWER,No,Unknown (Ultatel has no message flag),(Super Action Required),No,1796767958.240297
-(314) 960-7896,2026-12-08 11:06 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796756806.239761
-(217) 653-1620,2026-12-08 10:53 AM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1796755988.239728
-(636) 383-6081,2026-12-08 7:16 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796743002.239194
-(636) 383-6081,2026-12-08 7:13 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796742831.239169
