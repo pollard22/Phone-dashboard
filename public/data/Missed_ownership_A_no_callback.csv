@@ -1,4 +1,7 @@
 Caller,Miss datetime (PT),Who should have taken it,Ring group / DID / Description,Outcome,Called back in 24h?,Message taken?,Super handoff / open-loop note,AI path?,Call ID
+(774) 217-4485,2026-12-17 3:19 PM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1797549564.250889
+(636) 235-8515,2026-12-17 9:49 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1797529773.249143
+(618) 534-5334,2026-12-17 9:18 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1797527909.248929
 (209) 261-1356,2026-12-16 2:53 PM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1797461614.248122
 (573) 308-5312,2026-12-15 10:17 AM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1797358675.246359
 (557) 239-6515,2026-12-15 9:55 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1797357327.246320
@@ -11,5 +14,3 @@ Caller,Miss datetime (PT),Who should have taken it,Ring group / DID / Descriptio
 (605) 691-1131,2026-12-11 12:08 PM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1797019698.244038
 (770) 940-2041,2026-12-11 10:23 AM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1797013384.243867
 (636) 251-0092,2026-12-11 7:31 AM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,No,Unknown (Ultatel has no message flag),,Yes,1797003072.243494
-(917) 946-8707,2026-12-10 11:12 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796929977.242286
-(352) 871-2136,2026-12-10 9:42 AM,110 — Mara Pongayan Priagas,3146903389 / Mara Pongayan Priagas,NO ANSWER,No,Unknown (Ultatel has no message flag),,No,1796924552.241741
