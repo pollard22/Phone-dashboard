@@ -1,20 +1,20 @@
 {
-  "window_short": "Dec 14\u201320, 2026",
-  "window_slug": "2026-12-14_to_2026-12-20",
-  "dmin": "2026-12-14T08:05:32-06:00",
-  "dmax": "2026-12-20T16:43:42-06:00",
+  "window_short": "Dec 19\u201324, 2026",
+  "window_slug": "2026-12-19_to_2026-12-24",
+  "dmin": "2026-12-19T08:43:27-06:00",
+  "dmax": "2026-12-24T14:53:35-06:00",
   "kpis": {
-    "ultatel_inbound": 547,
-    "ultatel_inbound_answered": 408,
-    "ultatel_inbound_no_answer": 139,
-    "ultatel_inbound_no_answer_cleaned": 13,
-    "ultatel_outbound": 261,
-    "ultatel_outbound_answered": 204,
-    "ultatel_outbound_no_answer": 57,
-    "no_callback_24h_unique": 10,
-    "never_company_dialed": 3,
-    "dialed_earlier_only": 5,
-    "dialed_later_after_24h": 2,
+    "ultatel_inbound": 367,
+    "ultatel_inbound_answered": 265,
+    "ultatel_inbound_no_answer": 102,
+    "ultatel_inbound_no_answer_cleaned": 12,
+    "ultatel_outbound": 201,
+    "ultatel_outbound_answered": 152,
+    "ultatel_outbound_no_answer": 49,
+    "no_callback_24h_unique": 8,
+    "never_company_dialed": 6,
+    "dialed_earlier_only": 2,
+    "dialed_later_after_24h": 0,
     "super_open_loops": 23,
     "super_ultatel_overlap": 0,
     "super_only_open_loops": 23,
@@ -26,46 +26,46 @@
     "super_avg_talk": "1m 2s"
   },
   "paths": {
-    "json": "web-dashboard/deploy-pack-2026-12-21b/public/data/data-latest.json",
-    "a": "web-dashboard/deploy-pack-2026-12-21b/public/data/Missed_ownership_A_no_callback.csv",
-    "b": "web-dashboard/deploy-pack-2026-12-21b/public/data/Missed_ownership_B_called_back.csv",
-    "callback": "web-dashboard/deploy-pack-2026-12-21b/public/data/callback_hygiene_ultatel.csv",
-    "open_loops": "web-dashboard/deploy-pack-2026-12-21b/public/data/open_loops_super.csv",
-    "exclusions": "web-dashboard/deploy-pack-2026-12-21b/public/data/exclusions_method.csv",
-    "overview": "web-dashboard/deploy-pack-2026-12-21b/public/data/Overview.csv",
-    "not_called_back": "web-dashboard/deploy-pack-2026-12-21b/public/data/not_called_back.csv",
-    "called_back": "web-dashboard/deploy-pack-2026-12-21b/public/data/called_back.csv"
+    "json": "web-dashboard/deploy-pack-2026-12-26b/public/data/data-latest.json",
+    "a": "web-dashboard/deploy-pack-2026-12-26b/public/data/Missed_ownership_A_no_callback.csv",
+    "b": "web-dashboard/deploy-pack-2026-12-26b/public/data/Missed_ownership_B_called_back.csv",
+    "callback": "web-dashboard/deploy-pack-2026-12-26b/public/data/callback_hygiene_ultatel.csv",
+    "open_loops": "web-dashboard/deploy-pack-2026-12-26b/public/data/open_loops_super.csv",
+    "exclusions": "web-dashboard/deploy-pack-2026-12-26b/public/data/exclusions_method.csv",
+    "overview": "web-dashboard/deploy-pack-2026-12-26b/public/data/Overview.csv",
+    "not_called_back": "web-dashboard/deploy-pack-2026-12-26b/public/data/not_called_back.csv",
+    "called_back": "web-dashboard/deploy-pack-2026-12-26b/public/data/called_back.csv"
   },
   "summary": {
-    "window_label": "Dec 14\u201320, 2026 (Central Time)",
-    "export_end_ct": "Sun Dec 20, 2026 11:59 PM CT",
-    "total_calls": 341,
-    "answered_calls": 317,
-    "answered_by_super": 301,
-    "answered_by_staff": 16,
-    "missed_calls": 24,
-    "missed_rang_not_answered": 13,
-    "missed_went_to_voicemail": 11,
-    "transfer_failed_calls": 80,
-    "transfer_failed_callers": 51,
+    "window_label": "Dec 19\u201324, 2026 (Central Time)",
+    "export_end_ct": "Thu Dec 24, 2026 11:59 PM CT",
+    "total_calls": 214,
+    "answered_calls": 187,
+    "answered_by_super": 175,
+    "answered_by_staff": 12,
+    "missed_calls": 27,
+    "missed_rang_not_answered": 12,
+    "missed_went_to_voicemail": 15,
+    "transfer_failed_calls": 55,
+    "transfer_failed_callers": 43,
     "transfer_failed_anonymous_calls": 0,
-    "transfer_retried_and_answered_calls": 11,
-    "callers_with_a_missed_call": 66,
-    "callers_got_through_later": 21,
-    "unanswered_callers": 45,
-    "called_back": 14,
-    "not_called_back": 31,
-    "never_called": 20,
+    "transfer_retried_and_answered_calls": 5,
+    "callers_with_a_missed_call": 60,
+    "callers_got_through_later": 19,
+    "unanswered_callers": 41,
+    "called_back": 11,
+    "not_called_back": 30,
+    "never_called": 21,
     "not_called_back_by_group": {
-      "Leasing": 26,
-      "Maintenance": 2,
-      "Main line (Super AI receptionist)": 1,
+      "Leasing": 23,
+      "Emergency line": 4,
       "Direct line \u2014 Junior Ruiz (112) + Leasing": 1,
-      "Maintenance + Maintenance or Renewals (Tiffany 100)": 1
+      "Direct line \u2014 Sheila Laungayan (111)": 1,
+      "Maintenance": 1
     },
     "not_called_back_by_missed_type": {
-      "Super transfer not answered": 20,
-      "Went to voicemail": 6,
+      "Super transfer not answered": 17,
+      "Went to voicemail": 8,
       "Rang, not answered": 5
     },
     "labels": {
@@ -87,75 +87,72 @@
       "not_called_back": "Of the callers we didn't answer, how many have had no call from our phones since their last unanswered call (through the end of the export). A message Super took doesn't count as a callback.",
       "never_called": "Of the not-called-back callers, how many we never dialed at all during the week (not even before their missed call).",
       "waiting": "For not-called-back callers: time from their last unanswered call to the end of the export.",
-      "reconcile": "341 calls = 317 answered (301 by Super + 16 by staff) + 24 missed (13 rang with no answer + 11 went to voicemail). Of the 301 Super answered, 80 ended in a transfer nobody picked up (51 callers). 66 callers had a missed call or failed transfer; 21 got through later, leaving 45 callers we didn't answer: 14 called back, 31 not called back yet (20 of those never called this week)."
+      "reconcile": "214 calls = 187 answered (175 by Super + 12 by staff) + 27 missed (12 rang with no answer + 15 went to voicemail). Of the 175 Super answered, 55 ended in a transfer nobody picked up (43 callers). 60 callers had a missed call or failed transfer; 19 got through later, leaving 41 callers we didn't answer: 11 called back, 30 not called back yet (21 of those never called this week)."
     },
     "excluded": {
-      "super_transfer_legs": 204,
+      "super_transfer_legs": 152,
       "company_number_legs": 1,
-      "duplicate_rows_same_call_id": 1,
+      "duplicate_rows_same_call_id": 0,
       "anonymous_calls_in_total": 0,
       "note": "Excluded legs are not in total_calls; Super's transfer legs are used only to find failed transfers. Anonymous calls are counted as calls but can't be counted as callers."
     },
     "source": "Ultatel Call Details CSV; callback = any company OUT-Bound to the caller's number. Super open-loop logs used only to break ties when matching transfers. Personal cells, texts, and Super messages are not visible.",
     "super_links": {
       "source_file": "/workspace/ultatel/super-call-links-latest.csv",
-      "rows_in_file": 351,
-      "not_called_back_with_link": 20,
-      "called_back_with_link": 10,
+      "rows_in_file": 380,
+      "not_called_back_with_link": 17,
+      "called_back_with_link": 0,
       "not_called_back_by_status": {
-        "linked": 20,
-        "no Super call": 11
+        "linked": 17,
+        "no Super call": 13
       },
       "called_back_by_status": {
-        "linked": 10,
-        "(no row)": 4
+        "(no row)": 11
       },
       "match_rule": "phone digits + last missed call (CT) within \u00b15 minutes"
     }
   },
   "not_called_back_by_group": {
-    "Leasing": 26,
-    "Maintenance": 2,
-    "Main line (Super AI receptionist)": 1,
+    "Leasing": 23,
+    "Emergency line": 4,
     "Direct line \u2014 Junior Ruiz (112) + Leasing": 1,
-    "Maintenance + Maintenance or Renewals (Tiffany 100)": 1
+    "Direct line \u2014 Sheila Laungayan (111)": 1,
+    "Maintenance": 1
   },
   "transfer_attribution": {
     "attribution_rule": "Ultatel has no field linking a transfer leg to the caller's call, so each leg from Super's number (314) 665-2265 is matched to the answered main-line (601) call it sits inside (leg starts after the call starts and ends no more than 3 seconds after the call ends). If more than one call fits, Super's own log (caller phone + CT time) breaks the tie; otherwise the leg is left unattributed. Legs within one call are collapsed into one transfer attempt; it failed if no person picked up any leg.",
-    "legs_total": 197,
-    "legs_matched": 153,
-    "legs_match_rate_pct": 77.7,
+    "legs_total": 148,
+    "legs_matched": 116,
+    "legs_match_rate_pct": 78.4,
     "legs_by_method": {
-      "time containment (single call)": 153,
-      "ambiguous": 34,
-      "unmatched": 10
+      "time containment (single call)": 116,
+      "ambiguous": 23,
+      "unmatched": 9
     },
-    "not_answered_legs": 132,
-    "not_answered_legs_matched": 100,
-    "not_answered_legs_match_rate_pct": 75.8,
-    "attempts_matched": 133,
-    "failed_attempts_matched": 80,
+    "not_answered_legs": 97,
+    "not_answered_legs_matched": 73,
+    "not_answered_legs_match_rate_pct": 75.3,
+    "attempts_matched": 95,
+    "failed_attempts_matched": 55,
     "failed_attempts_by_group": {
-      "Leasing": 74,
-      "Maintenance or Renewals (Tiffany 100)": 6,
-      "Direct line \u2014 Junior Ruiz (112)": 2,
-      "Maintenance": 2,
+      "Leasing": 53,
+      "Direct line \u2014 Junior Ruiz (112)": 4,
+      "Maintenance or Renewals (Tiffany 100)": 2,
       "Emergency line": 1,
-      "Renewals & Current Resident Issues": 1
+      "Maintenance": 1
     },
     "failed_attempts_by_groups_tried": {
-      "Leasing": 72,
-      "Maintenance or Renewals (Tiffany 100)": 2,
-      "Direct line \u2014 Junior Ruiz (112) + Leasing": 2,
-      "Maintenance + Maintenance or Renewals (Tiffany 100)": 2,
+      "Leasing": 49,
+      "Direct line \u2014 Junior Ruiz (112) + Leasing": 4,
       "Emergency line + Maintenance or Renewals (Tiffany 100)": 1,
-      "Renewals & Current Resident Issues + Maintenance or Renewals (Tiffany 100)": 1
+      "Maintenance + Maintenance or Renewals (Tiffany 100)": 1
     },
-    "failed_attempts_to_voicemail": 3,
-    "retried_and_answered": 11,
-    "unattributed_failed_attempts": 22,
+    "failed_attempts_to_voicemail": 4,
+    "retried_and_answered": 5,
+    "unattributed_failed_attempts": 16,
     "unattributed_failed_by_group": {
-      "Leasing": 22
+      "Leasing": 14,
+      "Direct line \u2014 Junior Ruiz (112)": 3
     },
     "super_log_cross_check": {
       "log_rows": 54,
@@ -165,15 +162,14 @@
       "matched_to_answered_transfer": 0,
       "no_transfer_leg_matched": 0
     },
-    "count": 132,
-    "answered": 65,
+    "count": 97,
+    "answered": 51,
     "by_group": {
-      "Leasing": 112,
-      "Maintenance or Renewals (Tiffany 100)": 8,
-      "Direct line \u2014 Junior Ruiz (112)": 7,
-      "Maintenance": 3,
+      "Leasing": 84,
+      "Direct line \u2014 Junior Ruiz (112)": 9,
+      "Maintenance or Renewals (Tiffany 100)": 2,
       "Emergency line": 1,
-      "Renewals & Current Resident Issues": 1
+      "Maintenance": 1
     },
     "note": "Failed transfers we could match are in the caller list. Unattributed ones are listed separately because Ultatel only shows Super's number on them."
   }
