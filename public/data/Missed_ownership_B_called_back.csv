@@ -1,3 +1,5 @@
 Caller,Miss datetime (PT),Who should have taken it,Ring group / DID / Description,Outcome,Called back in 24h?,Message taken?,Super handoff / open-loop note,AI path?,Call ID
+(636) 445-1925,2026-12-22 8:01 AM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,Yes,Unknown (Ultatel has no message flag),,Yes,1797955278.253818
+(314) 495-9894,2026-12-21 2:48 PM,601 — AI Agent Number Ring Group,3146908561 / Main Number,NO ANSWER,Yes,Unknown (Ultatel has no message flag),,Yes,1797893289.253633
 (800) 392-1310,2026-12-20 1:41 PM,76001 — 76001,3146901210 / Emergency-Main Line,NO ANSWER,Yes,Unknown (Ultatel has no message flag),,No,1797802866.252079
 (314) 570-6629,2026-12-19 7:59 AM,76001 — 76001,3146901210 / Emergency-Main Line,NO ANSWER,Yes,Unknown (Ultatel has no message flag),,No,1797695969.251837

@@ -1,81 +1,56 @@
 Caller,Call time (CT),Groups tried,What Super tried,Went to voicemail,Main Call ID,Transfer leg Call IDs,Attributed
-(660) 221-3440,"Mon Dec 14, 2026 12:35 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797273346.245154,1797273386.245158,Yes
-(660) 221-3440,"Mon Dec 14, 2026 12:38 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797273503.245177,1797273581.245181,Yes
-(573) 380-1907,"Mon Dec 14, 2026 12:44 PM CT",Maintenance or Renewals (Tiffany 100),Tiffany Recktenwald 100 (no answer),No,1797273842.245205,1797273889.245209,Yes
-(573) 808-4611,"Mon Dec 14, 2026 1:37 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797277065.245227,1797277103.245231,Yes
-(903) 330-9034,"Mon Dec 14, 2026 2:19 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797279593.245330,1797279630.245334,Yes
-(636) 385-0737,"Mon Dec 14, 2026 2:40 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797280844.245353,1797280896.245357,Yes
-(573) 380-1907,"Mon Dec 14, 2026 2:46 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797281209.245385,1797281257.245389,Yes
-(573) 760-4191,"Mon Dec 14, 2026 2:57 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797281838.245408,1797281906.245412,Yes
-(573) 380-1907,"Mon Dec 14, 2026 3:01 PM CT",Maintenance or Renewals (Tiffany 100),Tiffany Recktenwald 100 (no answer),No,1797282063.245431,1797282105.245435,Yes
-(213) 338-7437,"Mon Dec 14, 2026 3:06 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797282388.245440,1797282479.245444,Yes
-(314) 598-6946,"Mon Dec 14, 2026 3:27 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797283677.245483,1797283720.245487,Yes
-(314) 913-2580,"Mon Dec 14, 2026 3:30 PM CT",Leasing,"Lindsay Smith 101 → voicemail → Leasing ring group 615 (rang 101, 102, 110) (no answer)",Yes,1797283809.245512,"1797283846.245516,1797283901.245518",Yes
-(770) 539-5351,"Mon Dec 14, 2026 3:53 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797285180.245572,1797285240.245587,Yes
-(270) 727-2119,"Mon Dec 14, 2026 4:06 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797285993.245646,1797286063.245650,Yes
-(573) 308-5312,"Mon Dec 14, 2026 4:30 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797287403.245704,1797287448.245708,Yes
-(557) 239-6515,"Mon Dec 14, 2026 4:49 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797288593.245726,1797288698.245730,Yes
-(636) 297-1766,"Mon Dec 14, 2026 4:52 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797288724.245743,1797288762.245749,Yes
-(832) 202-7107,"Mon Dec 14, 2026 4:55 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797288945.245764,1797289005.245768,Yes
-(314) 913-2580,"Mon Dec 14, 2026 5:05 PM CT",Leasing,"Lindsay Smith 101 → voicemail → Leasing ring group 615 (rang 101, 102, 110) (no answer)",Yes,1797289530.245836,"1797289572.245840,1797289638.245842",Yes
-(660) 651-7074,"Mon Dec 14, 2026 5:40 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797291619.245857,1797291666.245861,Yes
-(573) 516-4790,"Tue Dec 15, 2026 9:30 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797348651.245957,1797348701.245963,Yes
-(636) 357-3794,"Tue Dec 15, 2026 10:23 AM CT","Emergency line, Maintenance or Renewals (Tiffany 100)",Jermale(Mel) Stovall 104 (no answer) → Tiffany Recktenwald 100 (no answer),No,1797351806.246087,"1797351846.246091,1797351876.246096",Yes
-(573) 760-4191,"Tue Dec 15, 2026 11:31 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797355916.246204,1797355954.246209,Yes
-(309) 779-8003,"Tue Dec 15, 2026 11:47 AM CT","Direct line — Junior Ruiz (112), Leasing","Junior Ruiz 112 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797356877.246258,"1797356915.246262,1797356944.246265",Yes
-(636) 667-1479,"Tue Dec 15, 2026 12:40 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797360038.246374,1797360092.246378,Yes
-(850) 293-0624,"Tue Dec 15, 2026 1:33 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797363196.246421,1797363276.246425,Yes
-(636) 409-4730,"Tue Dec 15, 2026 1:53 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797364436.246510,1797364494.246516,Yes
-(636) 409-4730,"Tue Dec 15, 2026 2:26 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797366364.246564,1797366423.246568,Yes
-(573) 760-4191,"Tue Dec 15, 2026 2:29 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797366545.246587,1797366600.246591,Yes
-(314) 609-7861,"Tue Dec 15, 2026 2:34 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797366858.246616,1797366893.246620,Yes
-(636) 359-1270,"Tue Dec 15, 2026 2:51 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797367866.246691,1797367943.246701,Yes
-(812) 340-4151,"Tue Dec 15, 2026 3:13 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797369188.246723,1797369254.246727,Yes
-(636) 614-9114,"Tue Dec 15, 2026 3:55 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797371723.246772,1797371769.246779,Yes
-(682) 404-0763,"Tue Dec 15, 2026 4:48 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797374885.246897,1797374931.246902,Yes
-(636) 589-5697,"Tue Dec 15, 2026 5:14 PM CT","Maintenance, Maintenance or Renewals (Tiffany 100)",Jermale(Mel) Stovall 104 (no answer) → Tiffany Recktenwald 100 (no answer),No,1797376456.246945,"1797376505.246949,1797376536.246952",Yes
-(636) 577-2486,"Wed Dec 16, 2026 10:02 AM CT","Renewals & Current Resident Issues, Maintenance or Renewals (Tiffany 100)",Mercedes Recio 108 (no answer) → Tiffany Recktenwald 100 (no answer),No,1797436975.247045,"1797437025.247049,1797437052.247054",Yes
-(636) 577-2486,"Wed Dec 16, 2026 10:04 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797437096.247059,1797437133.247063,Yes
-(636) 577-2486,"Wed Dec 16, 2026 10:06 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797437170.247102,1797437217.247106,Yes
-(636) 577-2486,"Wed Dec 16, 2026 10:28 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797438518.247200,1797438549.247204,Yes
-(203) 554-9248,"Wed Dec 16, 2026 10:51 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797439899.247245,1797439948.247249,Yes
-(209) 261-1356,"Wed Dec 16, 2026 11:47 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797443239.247513,1797443282.247517,Yes
-(636) 577-2486,"Wed Dec 16, 2026 1:02 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797447748.247668,1797447803.247672,Yes
-(636) 577-2486,"Wed Dec 16, 2026 1:04 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797447885.247723,1797447936.247727,Yes
-(636) 577-2486,"Wed Dec 16, 2026 1:07 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797448057.247766,1797448109.247770,Yes
-(314) 391-3117,"Wed Dec 16, 2026 1:26 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797449175.247811,1797449230.247815,Yes
-(317) 721-7517,"Wed Dec 16, 2026 3:26 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797456392.247928,1797456424.247932,Yes
-(636) 384-6750,"Wed Dec 16, 2026 4:22 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797459757.248041,1797459787.248045,Yes
-(770) 940-2041,"Wed Dec 16, 2026 4:25 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797459943.248060,1797460003.248066,Yes
-(317) 721-7517,"Wed Dec 16, 2026 4:30 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797460249.248084,1797460292.248088,Yes
-(636) 775-3617,"Wed Dec 16, 2026 4:37 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797460649.248103,1797460696.248107,Yes
-(636) 384-6750,"Wed Dec 16, 2026 5:05 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797462310.248141,1797462341.248145,Yes
-(314) 448-9475,"Wed Dec 16, 2026 5:57 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797465463.248188,1797465502.248192,Yes
-(541) 729-9842,"Thu Dec 17, 2026 10:26 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797524765.248434,1797524832.248438,Yes
-(203) 554-9248,"Thu Dec 17, 2026 10:41 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797525687.248612,1797525740.248616,Yes
-(636) 543-5513,"Thu Dec 17, 2026 10:54 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797526453.248768,1797526513.248772,Yes
-(636) 297-0110,"Thu Dec 17, 2026 11:09 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797527385.248861,1797527456.248865,Yes
-(602) 717-6656,"Thu Dec 17, 2026 11:42 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797529336.248985,1797529395.248992,Yes
-(541) 729-9842,"Thu Dec 17, 2026 11:45 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797529530.249063,1797529591.249070,Yes
-(573) 308-5312,"Thu Dec 17, 2026 12:19 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797531548.249199,1797531587.249203,Yes
-(636) 290-9578,"Thu Dec 17, 2026 12:28 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797532102.249266,1797532149.249270,Yes
-(812) 821-2630,"Thu Dec 17, 2026 12:35 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797532520.249339,1797532573.249343,Yes
-(314) 619-7367,"Thu Dec 17, 2026 12:38 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797532684.249406,1797532733.249410,Yes
-(636) 290-9578,"Thu Dec 17, 2026 12:40 PM CT","Maintenance, Maintenance or Renewals (Tiffany 100)",Jermale(Mel) Stovall 104 → voicemail → Tiffany Recktenwald 100 (no answer),Yes,1797532837.249473,"1797532883.249477,1797532972.249479",Yes
-(636) 290-9578,"Thu Dec 17, 2026 12:59 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797533952.249492,1797534000.249496,Yes
-(541) 729-9842,"Thu Dec 17, 2026 2:10 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797538201.249907,1797538268.249911,Yes
-(636) 290-0376,"Thu Dec 17, 2026 2:23 PM CT",Leasing,"Stacey Demos 102 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797539039.249974,"1797539090.249993,1797539118.249996",Yes
-(636) 290-0376,"Thu Dec 17, 2026 2:32 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797539526.250059,1797539567.250063,Yes
-(832) 897-3305,"Thu Dec 17, 2026 2:41 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797540111.250126,1797540176.250130,Yes
-(314) 850-9261,"Thu Dec 17, 2026 3:00 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797541213.250260,1797541251.250264,Yes
-(636) 241-0588,"Thu Dec 17, 2026 3:06 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797541572.250344,1797541630.250348,Yes
-(314) 609-7861,"Thu Dec 17, 2026 3:53 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797544424.250560,1797544458.250564,Yes
-(580) 628-1554,"Thu Dec 17, 2026 3:55 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797544546.250633,1797544627.250637,Yes
-(314) 619-7367,"Thu Dec 17, 2026 5:55 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797551754.250905,1797551808.250909,Yes
-(314) 619-7367,"Thu Dec 17, 2026 5:59 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797551949.250972,1797551995.250976,Yes
 (636) 614-9114,"Sat Dec 19, 2026 11:04 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797699885.251881,1797700005.251885,Yes
 (636) 735-5290,"Sat Dec 19, 2026 11:19 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797700742.251908,1797700792.251917,Yes
 (636) 735-5290,"Sat Dec 19, 2026 11:29 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797701392.251932,1797701449.251936,Yes
 (573) 308-5312,"Sat Dec 19, 2026 12:42 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797705764.251963,1797705809.251967,Yes
 (636) 248-7733,"Sat Dec 19, 2026 2:05 PM CT","Direct line — Junior Ruiz (112), Leasing","Junior Ruiz 112 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797710739.252001,"1797710795.252005,1797710824.252008",Yes
 (314) 619-7367,"Sat Dec 19, 2026 2:14 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797711261.252023,1797711309.252027,Yes
+(636) 295-3956,"Mon Dec 21, 2026 10:27 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797870456.252311,1797870502.252316,Yes
+(636) 290-8189,"Mon Dec 21, 2026 10:28 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797870506.252321,1797870559.252338,Yes
+(314) 225-1982,"Mon Dec 21, 2026 10:30 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797870614.252356,1797870709.252362,Yes
+(573) 808-4611,"Mon Dec 21, 2026 11:04 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797872679.252568,1797872719.252576,Yes
+(314) 356-6901,"Mon Dec 21, 2026 11:11 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797873117.252613,1797873172.252617,Yes
+(636) 528-7604,"Mon Dec 21, 2026 11:56 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797875779.252721,1797875822.252725,Yes
+(314) 262-3939,"Mon Dec 21, 2026 12:19 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797877170.252764,1797877204.252768,Yes
+(573) 280-9684,"Mon Dec 21, 2026 12:31 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797877893.252806,1797877976.252810,Yes
+(870) 377-0976,"Mon Dec 21, 2026 1:04 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797879869.252874,1797879926.252895,Yes
+(314) 619-2657,"Mon Dec 21, 2026 1:25 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797881119.253016,1797881167.253020,Yes
+(660) 651-7074,"Mon Dec 21, 2026 1:34 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797881640.253047,1797881684.253051,Yes
+(636) 699-9155,"Mon Dec 21, 2026 1:35 PM CT",Leasing,"Lindsay Smith 101 → voicemail → Leasing ring group 615 (rang 101, 102, 110) (no answer)",Yes,1797881732.253068,"1797881779.253075,1797881831.253080",Yes
+(636) 358-4007,"Mon Dec 21, 2026 1:39 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797881979.253099,1797882023.253103,Yes
+(636) 312-6570,"Mon Dec 21, 2026 2:01 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797883317.253146,1797883362.253151,Yes
+(567) 808-4374,"Mon Dec 21, 2026 3:05 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797887117.253279,1797887177.253283,Yes
+(636) 649-9478,"Mon Dec 21, 2026 3:08 PM CT","Direct line — Junior Ruiz (112), Leasing","Junior Ruiz 112 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797887323.253302,"1797887364.253306,1797887391.253309",Yes
+(850) 293-0624,"Mon Dec 21, 2026 3:35 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797888924.253380,1797888991.253384,Yes
+(314) 714-8350,"Mon Dec 21, 2026 3:47 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797889677.253413,1797889787.253417,Yes
+(314) 372-1001,"Mon Dec 21, 2026 3:53 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797890020.253445,1797890070.253449,Yes
+(314) 372-1001,"Mon Dec 21, 2026 4:06 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797890795.253468,1797890836.253472,Yes
+(815) 690-8490,"Mon Dec 21, 2026 4:09 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797890977.253493,1797891025.253497,Yes
+(636) 445-1925,"Mon Dec 21, 2026 4:19 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797891595.253546,1797891652.253550,Yes
+(573) 552-2405,"Mon Dec 21, 2026 4:33 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797892406.253581,1797892457.253585,Yes
+(636) 633-4059,"Mon Dec 21, 2026 4:39 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797892780.253606,1797892852.253610,Yes
+(636) 445-1925,"Tue Dec 22, 2026 10:03 AM CT","Direct line — Junior Ruiz (112), Leasing","Junior Ruiz 112 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797955434.253842,"1797955476.253846,1797955505.253849",Yes
+(816) 982-3402,"Tue Dec 22, 2026 10:07 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797955649.253881,1797955735.253916,Yes
+(816) 982-3402,"Tue Dec 22, 2026 10:13 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797956003.253937,1797956061.253941,Yes
+(682) 374-7525,"Tue Dec 22, 2026 10:26 AM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797956779.253969,"1797956784.253973,1797956823.253990",Yes
+(270) 727-2119,"Tue Dec 22, 2026 11:57 AM CT",Leasing,"Lindsay Smith 101 → voicemail → Leasing ring group 615 (rang 101, 102, 110) (no answer)",Yes,1797962223.254210,"1797962267.254214,1797962321.254216",Yes
+(636) 297-7464,"Tue Dec 22, 2026 12:03 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797962615.254244,1797962666.254248,Yes
+(636) 297-8687,"Tue Dec 22, 2026 12:18 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797963511.254313,1797963548.254320,Yes
+(309) 779-8003,"Tue Dec 22, 2026 12:36 PM CT",Leasing,"Stacey Demos 102 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797964617.254339,"1797964661.254343,1797964688.254346",Yes
+(314) 486-5077,"Tue Dec 22, 2026 1:21 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797967264.254401,1797967316.254405,Yes
+(682) 374-7525,"Tue Dec 22, 2026 1:31 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797967881.254424,1797967919.254428,Yes
+(682) 374-7525,"Tue Dec 22, 2026 1:37 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797968279.254447,1797968312.254451,Yes
+(573) 725-9185,"Tue Dec 22, 2026 2:21 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797970901.254520,1797970948.254524,Yes
+(314) 495-9894,"Tue Dec 22, 2026 5:09 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1797980971.254717,1797981077.254730,Yes
+(636) 359-6744,"Wed Dec 23, 2026 10:09 AM CT","Emergency line, Maintenance or Renewals (Tiffany 100)",Jermale(Mel) Stovall 104 (no answer) → Tiffany Recktenwald 100 (no answer),No,1798042176.254872,"1798042216.254877,1798042244.254882",Yes
+(309) 779-8003,"Wed Dec 23, 2026 12:02 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1798048957.255071,1798049007.255075,Yes
+(314) 766-0960,"Wed Dec 23, 2026 12:46 PM CT","Maintenance, Maintenance or Renewals (Tiffany 100)",Jermale(Mel) Stovall 104 (no answer) → Tiffany Recktenwald 100 (no answer),No,1798051571.255183,"1798051654.255187,1798051683.255190",Yes
+(309) 779-8003,"Wed Dec 23, 2026 1:06 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1798052811.255227,1798052862.255231,Yes
+(956) 563-4037,"Wed Dec 23, 2026 1:38 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1798054722.255260,1798054804.255264,Yes
+(573) 822-2764,"Wed Dec 23, 2026 3:23 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1798060985.255307,1798061040.255311,Yes
+(573) 822-2764,"Wed Dec 23, 2026 3:24 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1798061080.255326,1798061122.255330,Yes
+(314) 283-0761,"Wed Dec 23, 2026 3:44 PM CT",Leasing,"Stacey Demos 102 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1798062298.255345,"1798062339.255349,1798062370.255352",Yes
+(618) 772-1920,"Wed Dec 23, 2026 4:31 PM CT",Leasing,"Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1798065087.255364,1798065138.255368,Yes
+(636) 649-9478,"Wed Dec 23, 2026 4:51 PM CT","Direct line — Junior Ruiz (112), Leasing","Junior Ruiz 112 (no answer) → Leasing ring group 615 (rang 101, 102, 110) (no answer)",No,1798066319.255383,"1798066353.255387,1798066384.255390",Yes
+(636) 248-7733,"Wed Dec 23, 2026 5:35 PM CT",Leasing,"Lindsay Smith 101 → voicemail → Leasing ring group 615 (rang 101, 102, 110) (no answer)",Yes,1798068915.255405,"1798068957.255409,1798069013.255411",Yes
+(636) 248-7733,"Wed Dec 23, 2026 5:49 PM CT",Leasing,"Lindsay Smith 101 → voicemail → Leasing ring group 615 (rang 101, 102, 110) (no answer)",Yes,1798069798.255426,"1798069839.255430,1798069895.255432",Yes
