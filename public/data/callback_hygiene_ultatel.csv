@@ -3,26 +3,28 @@ Unique callers with ≥1 inbound NO ANSWER and no company OUT-Bound within 24h (
 
 Verification summary (exact from this rebuild)
 Check,Count
-Unique no-callback callers (24h rule) / Action-list callers checked,8
+Unique no-callback callers (24h rule) / Action-list callers checked,9
 False positives (had outbound within 24h) — should be 0,0
-Never dialed by company in this export,6
+Never dialed by company in this export,7
 On 24h list but company dialed earlier in the week only,2
 On 24h list but company dialed later than 24h after last miss,0
 
-Action list (8 unique no-callback callers)
+Action list (9 unique no-callback callers)
 Priority,Caller,Missed attempts,Last miss (PT),First miss (PT),On Super open list?,Super note,Likely path,Last extension tried,Main number DID?,AI ring group in path?,Window still open?,Last Call ID,What to do
-1,(314) 255-7662,1,Thu Dec 24 10:19 AM,Thu Dec 24 10:19 AM,No,,Other DID / extension path,104 — Jermale(Mel) Stovall,No,No,No,1798136361.255460,Return call — no Ultatel outbound within 24h of last miss
-2,(636) 978-5038,1,Wed Dec 23 10:55 AM,Wed Dec 23 10:55 AM,No,,Other DID / extension path,104 — Jermale(Mel) Stovall,No,No,No,1798052142.255208,Return call — no Ultatel outbound within 24h of last miss
-3,(314) 766-0960,1,Wed Dec 23 10:49 AM,Wed Dec 23 10:49 AM,No,,Other DID / extension path,104 — Jermale(Mel) Stovall,No,No,No,1798051785.255199,Return call — no Ultatel outbound within 24h of last miss
-4,(314) 368-0484,1,Wed Dec 23 10:30 AM,Wed Dec 23 10:30 AM,No,,Other DID / extension path,100 — Tiffany Recktenwald,No,No,No,1798050609.255141,Return call — no Ultatel outbound within 24h of last miss
-5,(314) 532-7705,1,Wed Dec 23 10:30 AM,Wed Dec 23 10:30 AM,No,,Other DID / extension path,100 — Tiffany Recktenwald,No,No,No,1798050597.255138,Return call — no Ultatel outbound within 24h of last miss
-6,(636) 251-2289,1,Wed Dec 23 10:17 AM,Wed Dec 23 10:17 AM,No,,Other DID / extension path,104 — Jermale(Mel) Stovall,No,No,No,1798049856.255111,Return call — no Ultatel outbound within 24h of last miss
-7,(443) 449-8468,1,Tue Dec 22 9:40 AM,Tue Dec 22 9:40 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1797961243.254202,Return call — no Ultatel outbound within 24h of last miss
-8,(314) 478-7999,1,Tue Dec 22 6:53 AM,Tue Dec 22 6:53 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1797951216.253725,"Review whether Super already messaged; if not, return call"
+1,(800) 222-8030,1,Sun Dec 27 9:31 AM,Sun Dec 27 9:31 AM,No,,Other DID / extension path,109 — Joel Nieber,No,No,No,1798392675.255648,Return call — no Ultatel outbound within 24h of last miss
+2,(314) 255-7662,1,Thu Dec 24 10:19 AM,Thu Dec 24 10:19 AM,No,,Other DID / extension path,104 — Jermale(Mel) Stovall,No,No,No,1798136361.255460,Return call — no Ultatel outbound within 24h of last miss
+3,(636) 978-5038,1,Wed Dec 23 10:55 AM,Wed Dec 23 10:55 AM,No,,Other DID / extension path,104 — Jermale(Mel) Stovall,No,No,No,1798052142.255208,Return call — no Ultatel outbound within 24h of last miss
+4,(314) 766-0960,1,Wed Dec 23 10:49 AM,Wed Dec 23 10:49 AM,No,,Other DID / extension path,104 — Jermale(Mel) Stovall,No,No,No,1798051785.255199,Return call — no Ultatel outbound within 24h of last miss
+5,(314) 368-0484,1,Wed Dec 23 10:30 AM,Wed Dec 23 10:30 AM,No,,Other DID / extension path,100 — Tiffany Recktenwald,No,No,No,1798050609.255141,Return call — no Ultatel outbound within 24h of last miss
+6,(314) 532-7705,1,Wed Dec 23 10:30 AM,Wed Dec 23 10:30 AM,No,,Other DID / extension path,100 — Tiffany Recktenwald,No,No,No,1798050597.255138,Return call — no Ultatel outbound within 24h of last miss
+7,(636) 251-2289,1,Wed Dec 23 10:17 AM,Wed Dec 23 10:17 AM,No,,Other DID / extension path,104 — Jermale(Mel) Stovall,No,No,No,1798049856.255111,Return call — no Ultatel outbound within 24h of last miss
+8,(443) 449-8468,1,Tue Dec 22 9:40 AM,Tue Dec 22 9:40 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1797961243.254202,Return call — no Ultatel outbound within 24h of last miss
+9,(314) 478-7999,1,Tue Dec 22 6:53 AM,Tue Dec 22 6:53 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1797951216.253725,"Review whether Super already messaged; if not, return call"
 
-"Never dialed (verified) — 6 callers with zero company OUT-Bound in the Dec 19–24, 2026 Ultatel export"
-Note: this is the stricter bar inside the 8. The other 2 were dialed at some other time in the week (too early or >24h late).
+"Never dialed (verified) — 7 callers with zero company OUT-Bound in the Dec 21–27, 2026 Ultatel export"
+Note: this is the stricter bar inside the 9. The other 2 were dialed at some other time in the week (too early or >24h late).
 Caller,Missed attempts,Last miss (PT),On Super open list?,Verification
+(800) 222-8030,1,Sun Dec 27 9:31 AM,No,Verified never dialed in this export
 (314) 255-7662,1,Thu Dec 24 10:19 AM,No,Verified never dialed in this export
 (636) 978-5038,1,Wed Dec 23 10:55 AM,No,Verified never dialed in this export
 (314) 766-0960,1,Wed Dec 23 10:49 AM,No,Verified never dialed in this export
