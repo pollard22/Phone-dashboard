@@ -6,8 +6,8 @@ Check,Count
 Unique no-callback callers (24h rule) / Action-list callers checked,9
 False positives (had outbound within 24h) — should be 0,0
 Never dialed by company in this export,7
-On 24h list but company dialed earlier in the week only,2
-On 24h list but company dialed later than 24h after last miss,0
+On 24h list but company dialed earlier in the week only,1
+On 24h list but company dialed later than 24h after last miss,1
 
 Action list (9 unique no-callback callers)
 Priority,Caller,Missed attempts,Last miss (PT),First miss (PT),On Super open list?,Super note,Likely path,Last extension tried,Main number DID?,AI ring group in path?,Window still open?,Last Call ID,What to do
@@ -21,7 +21,7 @@ Priority,Caller,Missed attempts,Last miss (PT),First miss (PT),On Super open lis
 8,(443) 449-8468,1,Tue Dec 22 9:40 AM,Tue Dec 22 9:40 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1797961243.254202,Return call — no Ultatel outbound within 24h of last miss
 9,(314) 478-7999,1,Tue Dec 22 6:53 AM,Tue Dec 22 6:53 AM,No,,Main line → AI ring group 601 (then human miss or abandon),601 — AI Agent Number Ring Group,Yes,Yes,No,1797951216.253725,"Review whether Super already messaged; if not, return call"
 
-"Never dialed (verified) — 7 callers with zero company OUT-Bound in the Dec 21–27, 2026 Ultatel export"
+"Never dialed (verified) — 7 callers with zero company OUT-Bound in the Dec 22–28, 2026 Ultatel export"
 Note: this is the stricter bar inside the 9. The other 2 were dialed at some other time in the week (too early or >24h late).
 Caller,Missed attempts,Last miss (PT),On Super open list?,Verification
 (800) 222-8030,1,Sun Dec 27 9:31 AM,No,Verified never dialed in this export
