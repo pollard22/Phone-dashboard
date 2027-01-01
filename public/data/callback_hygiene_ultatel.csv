@@ -3,21 +3,19 @@ Unique callers with ≥1 inbound NO ANSWER and no company OUT-Bound within 24h (
 
 Verification summary (exact from this rebuild)
 Check,Count
-Unique no-callback callers (24h rule) / Action-list callers checked,3
+Unique no-callback callers (24h rule) / Action-list callers checked,2
 False positives (had outbound within 24h) — should be 0,0
-Never dialed by company in this export,3
+Never dialed by company in this export,2
 On 24h list but company dialed earlier in the week only,0
 On 24h list but company dialed later than 24h after last miss,0
 
-Action list (3 unique no-callback callers)
+Action list (2 unique no-callback callers)
 Priority,Caller,Missed attempts,Last miss (PT),First miss (PT),On Super open list?,Super note,Likely path,Last extension tried,Main number DID?,AI ring group in path?,Window still open?,Last Call ID,What to do
 1,(314) 281-3296,1,Tue Dec 29 11:51 AM,Tue Dec 29 11:51 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1798573861.259457,Return call — no Ultatel outbound within 24h of last miss
 2,(800) 222-8030,1,Sun Dec 27 9:31 AM,Sun Dec 27 9:31 AM,No,,Other DID / extension path,109 — Joel Nieber,No,No,No,1798392675.255648,Return call — no Ultatel outbound within 24h of last miss
-3,(314) 255-7662,1,Thu Dec 24 10:19 AM,Thu Dec 24 10:19 AM,No,,Other DID / extension path,104 — Jermale(Mel) Stovall,No,No,No,1798136361.255460,Return call — no Ultatel outbound within 24h of last miss
 
-"Never dialed (verified) — 3 callers with zero company OUT-Bound in the Dec 24–30, 2026 Ultatel export"
-Note: this is the stricter bar inside the 3. The other 0 were dialed at some other time in the week (too early or >24h late).
+"Never dialed (verified) — 2 callers with zero company OUT-Bound in the Dec 26–31, 2026 Ultatel export"
+Note: this is the stricter bar inside the 2. The other 0 were dialed at some other time in the week (too early or >24h late).
 Caller,Missed attempts,Last miss (PT),On Super open list?,Verification
 (314) 281-3296,1,Tue Dec 29 11:51 AM,No,Verified never dialed in this export
 (800) 222-8030,1,Sun Dec 27 9:31 AM,No,Verified never dialed in this export
-(314) 255-7662,1,Thu Dec 24 10:19 AM,No,Verified never dialed in this export
