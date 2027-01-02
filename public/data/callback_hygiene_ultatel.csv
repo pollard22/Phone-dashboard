@@ -14,7 +14,7 @@ Priority,Caller,Missed attempts,Last miss (PT),First miss (PT),On Super open lis
 1,(314) 281-3296,1,Tue Dec 29 11:51 AM,Tue Dec 29 11:51 AM,No,,Other DID / extension path,110 — Mara Pongayan Priagas,No,No,No,1798573861.259457,Return call — no Ultatel outbound within 24h of last miss
 2,(800) 222-8030,1,Sun Dec 27 9:31 AM,Sun Dec 27 9:31 AM,No,,Other DID / extension path,109 — Joel Nieber,No,No,No,1798392675.255648,Return call — no Ultatel outbound within 24h of last miss
 
-"Never dialed (verified) — 2 callers with zero company OUT-Bound in the Dec 26–31, 2026 Ultatel export"
+"Never dialed (verified) — 2 callers with zero company OUT-Bound in the Dec 26–Jan 1, 2027 Ultatel export"
 Note: this is the stricter bar inside the 2. The other 0 were dialed at some other time in the week (too early or >24h late).
 Caller,Missed attempts,Last miss (PT),On Super open list?,Verification
 (314) 281-3296,1,Tue Dec 29 11:51 AM,No,Verified never dialed in this export

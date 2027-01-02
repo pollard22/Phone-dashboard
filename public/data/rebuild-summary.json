@@ -1,11 +1,11 @@
 {
-  "window_short": "Dec 26\u201331, 2026",
-  "window_slug": "2026-12-26_to_2026-12-31",
+  "window_short": "Dec 26\u2013Jan 1, 2027",
+  "window_slug": "2026-12-26_to_2027-01-01",
   "dmin": "2026-12-26T04:20:47-06:00",
-  "dmax": "2026-12-31T19:42:38-06:00",
+  "dmax": "2027-01-01T17:01:39-06:00",
   "kpis": {
-    "ultatel_inbound": 517,
-    "ultatel_inbound_answered": 391,
+    "ultatel_inbound": 525,
+    "ultatel_inbound_answered": 399,
     "ultatel_inbound_no_answer": 126,
     "ultatel_inbound_no_answer_cleaned": 5,
     "ultatel_outbound": 262,
@@ -26,22 +26,22 @@
     "super_avg_talk": "1m 2s"
   },
   "paths": {
-    "json": "web-dashboard/deploy-pack-2027-01-01b/public/data/data-latest.json",
-    "a": "web-dashboard/deploy-pack-2027-01-01b/public/data/Missed_ownership_A_no_callback.csv",
-    "b": "web-dashboard/deploy-pack-2027-01-01b/public/data/Missed_ownership_B_called_back.csv",
-    "callback": "web-dashboard/deploy-pack-2027-01-01b/public/data/callback_hygiene_ultatel.csv",
-    "open_loops": "web-dashboard/deploy-pack-2027-01-01b/public/data/open_loops_super.csv",
-    "exclusions": "web-dashboard/deploy-pack-2027-01-01b/public/data/exclusions_method.csv",
-    "overview": "web-dashboard/deploy-pack-2027-01-01b/public/data/Overview.csv",
-    "not_called_back": "web-dashboard/deploy-pack-2027-01-01b/public/data/not_called_back.csv",
-    "called_back": "web-dashboard/deploy-pack-2027-01-01b/public/data/called_back.csv"
+    "json": "web-dashboard/deploy-pack-2027-01-02b/public/data/data-latest.json",
+    "a": "web-dashboard/deploy-pack-2027-01-02b/public/data/Missed_ownership_A_no_callback.csv",
+    "b": "web-dashboard/deploy-pack-2027-01-02b/public/data/Missed_ownership_B_called_back.csv",
+    "callback": "web-dashboard/deploy-pack-2027-01-02b/public/data/callback_hygiene_ultatel.csv",
+    "open_loops": "web-dashboard/deploy-pack-2027-01-02b/public/data/open_loops_super.csv",
+    "exclusions": "web-dashboard/deploy-pack-2027-01-02b/public/data/exclusions_method.csv",
+    "overview": "web-dashboard/deploy-pack-2027-01-02b/public/data/Overview.csv",
+    "not_called_back": "web-dashboard/deploy-pack-2027-01-02b/public/data/not_called_back.csv",
+    "called_back": "web-dashboard/deploy-pack-2027-01-02b/public/data/called_back.csv"
   },
   "summary": {
-    "window_label": "Dec 26\u201331, 2026 (Central Time)",
-    "export_end_ct": "Thu Dec 31, 2026 11:59 PM CT",
-    "total_calls": 292,
-    "answered_calls": 265,
-    "answered_by_super": 257,
+    "window_label": "Dec 26\u2013Jan 1, 2027 (Central Time)",
+    "export_end_ct": "Fri Jan 1, 2027 11:59 PM CT",
+    "total_calls": 300,
+    "answered_calls": 273,
+    "answered_by_super": 265,
     "answered_by_staff": 8,
     "missed_calls": 27,
     "missed_rang_not_answered": 5,
@@ -87,7 +87,7 @@
       "not_called_back": "Of the callers we didn't answer, how many have had no call from our phones since their last unanswered call (through the end of the export). A message Super took doesn't count as a callback.",
       "never_called": "Of the not-called-back callers, how many we never dialed at all during the week (not even before their missed call).",
       "waiting": "For not-called-back callers: time from their last unanswered call to the end of the export.",
-      "reconcile": "292 calls = 265 answered (257 by Super + 8 by staff) + 27 missed (5 rang with no answer + 22 went to voicemail). Of the 257 Super answered, 66 ended in a transfer nobody picked up (51 callers). 67 callers had a missed call or failed transfer; 21 got through later, leaving 46 callers we didn't answer: 14 called back, 32 not called back yet (23 of those never called this week)."
+      "reconcile": "300 calls = 273 answered (265 by Super + 8 by staff) + 27 missed (5 rang with no answer + 22 went to voicemail). Of the 265 Super answered, 66 ended in a transfer nobody picked up (51 callers). 67 callers had a missed call or failed transfer; 21 got through later, leaving 46 callers we didn't answer: 14 called back, 32 not called back yet (23 of those never called this week)."
     },
     "excluded": {
       "super_transfer_legs": 225,
